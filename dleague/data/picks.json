@@ -1,5 +1,199 @@
 [
  {
+  "date": "2026-11-30",
+  "dayNo": 24,
+  "name": "來夢",
+  "team": "LDH SCREAM",
+  "block": "BLOCK VIBE",
+  "role": "DANCER #13",
+  "profileUrl": "https://home.dleague.co.jp/teams/sng6/dancers/gq9z/",
+  "headline": "一度は諦めかけた夢。チームの支柱が、待望の1勝をつかんだ。",
+  "why": "LDHのオーディションでは弟が先にデビューし、一時はダンスの道を諦めかけた。それでも立ち上がり、LDH SCREAMの「精神的支柱」に。チームはROUND.4でONODERA USER RUNBULLSに67.5%で勝ち、昨季開幕戦以来の勝利を挙げた。",
+  "videos": [
+   {
+    "id": "Xc9qiSIOKzY",
+    "title": "ROUND.4 LDH SCREAM「LOVE&HATE」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "reMQyzXuD9s",
+    "title": "ROUND.3 LDH SCREAM「STEP BACK」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "ivyNuAst_I0",
+    "title": "ROUND.1 LDH SCREAM「Up set」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.4",
+   "date": "2026-11-25",
+   "work": "LOVE&HATE",
+   "us": "LDH SCREAM",
+   "usScore": 67.5,
+   "them": "ONODERA USER RUNBULLS",
+   "themScore": 32.5,
+   "note": "今季初勝利。昨季開幕戦以来の白星。楽曲は「LOCO feat. DABO」。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "BLOCK HYPE",
+   "round": "ROUND.5",
+   "at": "2026-12-10T18:30:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.5",
+    "date": "2026-12-10",
+    "matches": [
+     {
+      "a": "CyberAgent Legit",
+      "b": "Medical Concierge I’moon",
+      "pick": "CyberAgent Legit",
+      "prob": 85,
+      "reason": "4連勝で並ぶ首位。I'moonはXEEDに0.2ポイント差で惜敗"
+     },
+     {
+      "a": "JTCC OVERRIDES",
+      "b": "List::X",
+      "pick": "List::X",
+      "prob": 85,
+      "reason": "JTCCは4連敗。List::Xは1勝3敗"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "Anker XEED",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 85,
+      "reason": "4連勝の首位。XEEDは3勝1敗で3位"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "dip BATTLES",
+      "pick": "CHANGE RAPTURES",
+      "prob": 75,
+      "reason": "ともに6pt。スコア合計はRAPTURESが27.2ポイント上"
+     },
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Benefit one MONOLIZ",
+      "pick": "Valuence INFINITIES",
+      "prob": 85,
+      "reason": "MONOLIZはまだ勝ちなし。Valuenceは2勝目を挙げた"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.5",
+    "date": "2026-12-11",
+    "matches": [
+     {
+      "a": "avex ROYALBRATS",
+      "b": "LDH SCREAM",
+      "pick": "avex ROYALBRATS",
+      "prob": 72,
+      "reason": "8ROCKSを破り2連勝。会場票64.1%はVIBE最高"
+     },
+     {
+      "a": "DYM MESSENGERS",
+      "b": "SBC NAIL the NAME",
+      "pick": "DYM MESSENGERS",
+      "prob": 85,
+      "reason": "4連勝で単独首位。スコア合計で97.35ポイント上"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "M＆A SOUKEN QUANTS",
+      "prob": 75,
+      "reason": "王者RAISERZを破り2勝目。RUNBULLSは未勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "3勝1敗の2位。スコア合計で51.45ポイント上"
+     },
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "FULLCAST RAISERZ",
+      "pick": "FULLCAST RAISERZ",
+      "prob": 67,
+      "reason": "ともに6pt。スコア合計はRAISERZが18.1ポイント上"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "2005年生まれ、大阪府出身。EXPG STUDIO OSAKAでダンスと出会い、EXILEや三代目 J SOUL BROTHERSのサポートダンサーを経験",
+   "LDHのオーディション「iCON Z 2022」では弟が先にデビュー。一時は諦めかけたが、HIPHOP・R&B・アクロバットを磨いてDリーガーの夢をかなえた",
+   "公式プロフィールでは「誰よりも熱く、情熱的にチームを牽引する、LDH SCREAMの精神的支柱」"
+  ],
+  "lookFor": "ROUND.4のテーマは「LOVE & HATE」。愛と憎しみが交錯する人間模様を、DABOが参加した楽曲で表現した。勝利をつかんだこの作品に注目。",
+  "trends": [
+   {
+    "title": "LDH SCREAMが今季初勝利",
+    "body": "ROUND.4でONODERA USER RUNBULLSに67.5%で勝利。昨季開幕戦以来の白星となった。"
+   },
+   {
+    "title": "MVDはQUANTSのGORIKING",
+    "body": "初めてのエースで昨季王者FULLCAST RAISERZを破った。「ダンスっていいなと素直に思った」とコメント。"
+   },
+   {
+    "title": "ROUND.5でSCREAMはavex ROYALBRATSと対戦",
+    "body": "12月11日のBLOCK VIBE 1st Match。ROYALBRATSはROUND.4で首位争いの8ROCKSを破り3位に上がった。"
+   },
+   {
+    "title": "ROUND.5は12月10日・11日",
+    "body": "10日（木）にBLOCK HYPE、11日（金）にBLOCK VIBE。開演18:30、TOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#ldhscream の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/ldhscream/"
+   },
+   {
+    "label": "#dleague の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/dleague/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#LDHSCREAM",
+   "#來夢",
+   "#LDH"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜來夢 プロフィール",
+    "url": "https://home.dleague.co.jp/teams/sng6/dancers/gq9z/"
+   },
+   {
+    "label": "二宮スポーツ｜新色MESSENGERS、無傷の４連勝 SCREAMが昨季開幕戦以来の勝利",
+    "url": "https://www.ninomiyasports.com/archives/141890"
+   },
+   {
+    "label": "日刊エンタメクリップ｜LDH SCREAM ROUND.4楽曲「LOCO feat. DABO」",
+    "url": "https://entameclip.com/news/495510/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.4 BLOCK VIBE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round4/vibe/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK VIBE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/vibe/"
+   }
+  ],
+  "updatedAt": "2026-11-30T05:30:00+09:00"
+ },
+ {
   "date": "2026-11-29",
   "dayNo": 23,
   "name": "MEME",
@@ -929,6 +1123,8 @@
   ],
   "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
   "highlights": [
+   "ROUND.4 BLOCK VIBEのMVD。初めてのエースで、昨季王者FULLCAST RAISERZに51.9%で勝利",
+   "「初めてのエースで、緊張とかいろいろあったんですが、本当に楽しく踊れた。ダンスっていいなと素直に思った」（MVD後のコメント）",
    "アニメーションダンスチーム「TRIQSTAR」のメンバー。世界的なダンスコンテストで優勝経験がある",
    "25-26 SEASONはQUANTSのクリエイティブディレクター兼SPダンサー",
    "26-27 SEASONからレギュラーダンサーとしてQUANTSに加入"
@@ -993,6 +1189,10 @@
    {
     "label": "D.LEAGUE公式｜GORIKING プロフィール",
     "url": "https://home.dleague.co.jp/teams/tv2x/dancers/8cuj/"
+   },
+   {
+    "label": "二宮スポーツ｜新色MESSENGERS、無傷の４連勝 SCREAMが昨季開幕戦以来の勝利",
+    "url": "https://www.ninomiyasports.com/archives/141890"
    }
   ],
   "updatedAt": "2026-11-25T05:30:00+09:00",
