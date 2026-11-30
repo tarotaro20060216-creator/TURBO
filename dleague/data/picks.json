@@ -1,5 +1,197 @@
 [
  {
+  "date": "2026-12-01",
+  "dayNo": 25,
+  "name": "Chris Ackey",
+  "team": "CyberAgent Legit",
+  "block": "BLOCK HYPE",
+  "role": "DANCER #13",
+  "genre": "LOCKING",
+  "instagram": "https://instagram.com/chris_ackey",
+  "profileUrl": "https://home.dleague.co.jp/teams/t0m9/dancers/70p8/",
+  "headline": "野球少年が大学で見つけたLocking。昨季の最優秀エースが全勝Legitを支える。",
+  "why": "大学からダンスを始め、Lockingを軸に国内外の大会で勝ってきた島根県出身のダンサー。昨季は最優秀エースパフォーマンス賞。Legitは今季も4連勝で、ROUND.4ではかつて在籍したdip BATTLESに58.0%で勝った。",
+  "videos": [
+   {
+    "id": "RvhBQGtj8XM",
+    "title": "ROUND.4 CyberAgent Legit「overcome」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "5XlQLkf4seM",
+    "title": "ROUND.3 CyberAgent Legit「Paint in style」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "KuNsfyVfskg",
+    "title": "ROUND.1 CyberAgent Legit「Go Harder」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.4",
+   "date": "2026-11-26",
+   "work": "overcome",
+   "us": "CyberAgent Legit",
+   "usScore": 58.0,
+   "them": "dip BATTLES",
+   "themScore": 42.0,
+   "note": "4連勝でKADOKAWA DREAMSと並ぶ12pt。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "BLOCK HYPE",
+   "round": "ROUND.5",
+   "at": "2026-12-10T18:30:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.5",
+    "date": "2026-12-10",
+    "matches": [
+     {
+      "a": "CyberAgent Legit",
+      "b": "Medical Concierge I’moon",
+      "pick": "CyberAgent Legit",
+      "prob": 85,
+      "reason": "4連勝で並ぶ首位。I'moonはXEEDに0.2ポイント差で惜敗"
+     },
+     {
+      "a": "JTCC OVERRIDES",
+      "b": "List::X",
+      "pick": "List::X",
+      "prob": 85,
+      "reason": "JTCCは4連敗。List::Xは1勝3敗"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "Anker XEED",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 85,
+      "reason": "4連勝の首位。XEEDは3勝1敗で3位"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "dip BATTLES",
+      "pick": "CHANGE RAPTURES",
+      "prob": 75,
+      "reason": "ともに6pt。スコア合計はRAPTURESが27.2ポイント上"
+     },
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Benefit one MONOLIZ",
+      "pick": "Valuence INFINITIES",
+      "prob": 85,
+      "reason": "MONOLIZはまだ勝ちなし。Valuenceは2勝目を挙げた"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.5",
+    "date": "2026-12-11",
+    "matches": [
+     {
+      "a": "avex ROYALBRATS",
+      "b": "LDH SCREAM",
+      "pick": "avex ROYALBRATS",
+      "prob": 72,
+      "reason": "8ROCKSを破り2連勝。会場票64.1%はVIBE最高"
+     },
+     {
+      "a": "DYM MESSENGERS",
+      "b": "SBC NAIL the NAME",
+      "pick": "DYM MESSENGERS",
+      "prob": 85,
+      "reason": "4連勝で単独首位。スコア合計で97.35ポイント上"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "M＆A SOUKEN QUANTS",
+      "prob": 75,
+      "reason": "王者RAISERZを破り2勝目。RUNBULLSは未勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "3勝1敗の2位。スコア合計で51.45ポイント上"
+     },
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "FULLCAST RAISERZ",
+      "pick": "FULLCAST RAISERZ",
+      "prob": 67,
+      "reason": "ともに6pt。スコア合計はRAISERZが18.1ポイント上"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "D.LEAGUE 25-26 SEASONで最優秀エースパフォーマンス賞",
+   "学生時代は野球に打ち込み、大学からダンスを始める。在学中に「FUNKY FUNKY Tokyo」優勝",
+   "2023年に中国の大会で3つ優勝し、同年「Summer Dance Forever Japan 2023」Locking Top3。21-22 SEASONはdip BATTLESに在籍"
+  ],
+  "lookFor": "Lockingは、動きをピタッと止める「ロック」と、指さしや手首を回す動きでリズムを刻むファンクのダンス。身体能力を生かした跳ねるような動きにも注目。",
+  "trends": [
+   {
+    "title": "Legitが4連勝、古巣対決も制す",
+    "body": "ROUND.4でdip BATTLESに58.0%で勝利。KADOKAWA DREAMSと並んで12ptで首位を争う。"
+   },
+   {
+    "title": "ROUND.5でLegitはI'moonと対戦",
+    "body": "12月10日の1st Match。I'moonはROUND.4でAnker XEEDに0.2ポイント差で敗れ、2勝2敗。"
+   },
+   {
+    "title": "DREAMSはAnker XEEDと",
+    "body": "同じ日の3rd Match。XEEDは古巣I'moonに競り勝ったMEMEを擁し、3勝1敗の3位。"
+   },
+   {
+    "title": "ROUND.5は12月10日・11日",
+    "body": "10日（木）にBLOCK HYPE、11日（金）にBLOCK VIBE。開演18:30、TOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#cyberagentlegit の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/cyberagentlegit/"
+   },
+   {
+    "label": "#locking の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/locking/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#CyberAgentLegit",
+   "#ChrisAckey",
+   "#Locking"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜Chris Ackey プロフィール",
+    "url": "https://home.dleague.co.jp/teams/t0m9/dancers/70p8/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.4 BLOCK HYPE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round4/hype/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK HYPE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/hype/"
+   },
+   {
+    "label": "Wikipedia｜CyberAgent Legit",
+    "url": "https://ja.wikipedia.org/wiki/CyberAgent_Legit"
+   }
+  ],
+  "updatedAt": "2026-12-01T05:30:00+09:00"
+ },
+ {
   "date": "2026-11-30",
   "dayNo": 24,
   "name": "來夢",
