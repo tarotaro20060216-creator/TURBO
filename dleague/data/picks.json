@@ -1,5 +1,192 @@
 [
  {
+  "date": "2026-12-04",
+  "dayNo": 28,
+  "name": "Lui",
+  "team": "FULLCAST RAISERZ",
+  "block": "BLOCK VIBE",
+  "role": "DANCER #11",
+  "instagram": "https://instagram.com/lui_hijikata11",
+  "profileUrl": "https://home.dleague.co.jp/teams/ttr7/dancers/926w/",
+  "headline": "AGTでゴールデンブザー。踊って、作って、王者を立て直す。",
+  "why": "世界的ダンスチーム「Chibi Unity」で世界大会を2度制し、「America's Got Talent」でゴールデンブザーを獲得。昨季はプレイヤーと作品制作の両面でRAISERZの完全優勝に貢献した。王者は今季2勝2敗で、ROUND.5ではSEGA SAMMY LUXと当たる。",
+  "videos": [
+   {
+    "id": "URdIkzTr88w",
+    "title": "ROUND.4 FULLCAST RAISERZ「SOUL SPEAKS」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "H3sqAv6FaIA",
+    "title": "ROUND.3 FULLCAST RAISERZ「FIRE UP」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "UyLrd4GWeKM",
+    "title": "ROUND.1 FULLCAST RAISERZ「BEYOND」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.4",
+   "date": "2026-11-25",
+   "work": "SOUL SPEAKS",
+   "us": "FULLCAST RAISERZ",
+   "usScore": 48.1,
+   "them": "M＆A SOUKEN QUANTS",
+   "themScore": 51.9,
+   "note": "QUANTSに3.8ポイント差で敗れ、2勝2敗。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "BLOCK HYPE",
+   "round": "ROUND.5",
+   "at": "2026-12-10T18:30:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.5",
+    "date": "2026-12-10",
+    "matches": [
+     {
+      "a": "CyberAgent Legit",
+      "b": "Medical Concierge I’moon",
+      "pick": "CyberAgent Legit",
+      "prob": 85,
+      "reason": "4連勝で並ぶ首位。I'moonはXEEDに0.2ポイント差で惜敗"
+     },
+     {
+      "a": "JTCC OVERRIDES",
+      "b": "List::X",
+      "pick": "List::X",
+      "prob": 85,
+      "reason": "JTCCは4連敗。List::Xは1勝3敗"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "Anker XEED",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 85,
+      "reason": "4連勝の首位。XEEDは3勝1敗で3位"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "dip BATTLES",
+      "pick": "CHANGE RAPTURES",
+      "prob": 75,
+      "reason": "ともに6pt。スコア合計はRAPTURESが27.2ポイント上"
+     },
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Benefit one MONOLIZ",
+      "pick": "Valuence INFINITIES",
+      "prob": 85,
+      "reason": "MONOLIZはまだ勝ちなし。Valuenceは2勝目を挙げた"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.5",
+    "date": "2026-12-11",
+    "matches": [
+     {
+      "a": "avex ROYALBRATS",
+      "b": "LDH SCREAM",
+      "pick": "avex ROYALBRATS",
+      "prob": 72,
+      "reason": "8ROCKSを破り2連勝。会場票64.1%はVIBE最高"
+     },
+     {
+      "a": "DYM MESSENGERS",
+      "b": "SBC NAIL the NAME",
+      "pick": "DYM MESSENGERS",
+      "prob": 85,
+      "reason": "4連勝で単独首位。スコア合計で97.35ポイント上"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "M＆A SOUKEN QUANTS",
+      "prob": 75,
+      "reason": "王者RAISERZを破り2勝目。RUNBULLSは未勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "3勝1敗の2位。スコア合計で51.45ポイント上"
+     },
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "FULLCAST RAISERZ",
+      "pick": "FULLCAST RAISERZ",
+      "prob": 67,
+      "reason": "ともに6pt。スコア合計はRAISERZが18.1ポイント上"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "高校のダンス部で関東大会優勝・全国大会準優勝。卒業後「Chibi Unity」で世界大会2度優勝",
+   "「America's Got Talent」でゴールデンブザーを獲得",
+   "25-26 SEASONはプレイヤーと作品制作の両面で完全優勝に貢献。母校ダンス部のコーチとしても4度日本一に導いた"
+  ],
+  "lookFor": "KRUMPを中心にしたRAISERZの中で、作品づくりにも関わる存在。ROUND.4「SOUL SPEAKS」での見せ方と、昨季王者がROUND.5でどう立て直すかに注目。",
+  "trends": [
+   {
+    "title": "王者RAISERZは2勝2敗",
+    "body": "ROUND.4でM＆A SOUKEN QUANTSに48.1%で敗れた。スコア合計222.5%はBLOCK VIBE 4位。"
+   },
+   {
+    "title": "ROUND.5はLUX対RAISERZ",
+    "body": "12月11日の5th Match。どちらも6pt。予想はスコア合計で上回るRAISERZ。"
+   },
+   {
+    "title": "BLOCK VIBEは6チームが6ptで並ぶ",
+    "body": "首位DYM（12pt）、2位8ROCKS（9pt）のあと、3位から8位までが同じ6pt。ROUND.5で抜け出すチームが出る。"
+   },
+   {
+    "title": "ROUND.5は12月10日・11日",
+    "body": "10日（木）にBLOCK HYPE、11日（金）にBLOCK VIBE。開演18:30、TOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#fullcastraiserz の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/fullcastraiserz/"
+   },
+   {
+    "label": "#dleague の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/dleague/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#FULLCASTRAISERZ",
+   "#Lui",
+   "#ChibiUnity"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜Lui プロフィール",
+    "url": "https://home.dleague.co.jp/teams/ttr7/dancers/926w/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.4 BLOCK VIBE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round4/vibe/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK VIBE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/vibe/"
+   }
+  ],
+  "updatedAt": "2026-12-04T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-03",
   "dayNo": 27,
   "name": "ITTON",
