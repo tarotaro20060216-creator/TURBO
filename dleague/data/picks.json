@@ -1,5 +1,192 @@
 [
  {
+  "date": "2026-12-06",
+  "dayNo": 30,
+  "name": "kooouya",
+  "team": "avex ROYALBRATS",
+  "block": "BLOCK VIBE",
+  "role": "DANCER #97",
+  "instagram": "https://instagram.com/kooouya_ganmi",
+  "profileUrl": "https://home.dleague.co.jp/teams/tah0/dancers/pt9n/",
+  "headline": "GANMIで世界を獲った振付師が、aRBの2連勝を支える。",
+  "why": "ダンスチーム「GANMI」で2016年に「VIBE DANCE COMPETITION XXI」を制し、Da-iCEやBE:FIRSTの振付も手がける。昨季のSP DANCERから今季正式加入。avex ROYALBRATSはROUND.4で8ROCKSを破って2連勝、3位に上がった。",
+  "videos": [
+   {
+    "id": "ji3Ve7uhemw",
+    "title": "ROUND.4 avex ROYALBRATS「エキチカ」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "5SkLyonT62E",
+    "title": "ROUND.3 avex ROYALBRATS「Going up?」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "UBeGER15jSw",
+    "title": "ROUND.1 avex ROYALBRATS「wit love」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.4",
+   "date": "2026-11-25",
+   "work": "エキチカ",
+   "us": "avex ROYALBRATS",
+   "usScore": 53.15,
+   "them": "KOSÉ 8ROCKS",
+   "themScore": 46.85,
+   "note": "開幕3連勝の8ROCKSに初黒星をつけた。2連勝で3位。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "BLOCK HYPE",
+   "round": "ROUND.5",
+   "at": "2026-12-10T18:30:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.5",
+    "date": "2026-12-10",
+    "matches": [
+     {
+      "a": "CyberAgent Legit",
+      "b": "Medical Concierge I’moon",
+      "pick": "CyberAgent Legit",
+      "prob": 85,
+      "reason": "4連勝で並ぶ首位。I'moonはXEEDに0.2ポイント差で惜敗"
+     },
+     {
+      "a": "JTCC OVERRIDES",
+      "b": "List::X",
+      "pick": "List::X",
+      "prob": 85,
+      "reason": "JTCCは4連敗。List::Xは1勝3敗"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "Anker XEED",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 85,
+      "reason": "4連勝の首位。XEEDは3勝1敗で3位"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "dip BATTLES",
+      "pick": "CHANGE RAPTURES",
+      "prob": 75,
+      "reason": "ともに6pt。スコア合計はRAPTURESが27.2ポイント上"
+     },
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Benefit one MONOLIZ",
+      "pick": "Valuence INFINITIES",
+      "prob": 85,
+      "reason": "MONOLIZはまだ勝ちなし。Valuenceは2勝目を挙げた"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.5",
+    "date": "2026-12-11",
+    "matches": [
+     {
+      "a": "avex ROYALBRATS",
+      "b": "LDH SCREAM",
+      "pick": "avex ROYALBRATS",
+      "prob": 72,
+      "reason": "8ROCKSを破り2連勝。会場票64.1%はVIBE最高"
+     },
+     {
+      "a": "DYM MESSENGERS",
+      "b": "SBC NAIL the NAME",
+      "pick": "DYM MESSENGERS",
+      "prob": 85,
+      "reason": "4連勝で単独首位。スコア合計で97.35ポイント上"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "M＆A SOUKEN QUANTS",
+      "prob": 75,
+      "reason": "王者RAISERZを破り2勝目。RUNBULLSは未勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "3勝1敗の2位。スコア合計で51.45ポイント上"
+     },
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "FULLCAST RAISERZ",
+      "pick": "FULLCAST RAISERZ",
+      "prob": 67,
+      "reason": "ともに6pt。スコア合計はRAISERZが18.1ポイント上"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "ダンスチーム「GANMI」のメンバーとして、2016年「VIBE DANCE COMPETITION XXI」優勝",
+   "振付師としてDa-iCE、BE:FIRST、w-inds.、原因は自分にある。などを担当。Wanna OneやSKY-HIのバックダンサーも",
+   "25-26 SEASONはROUND.5・6にSP DANCERとして参加し、26-27 SEASONから正式加入"
+  ],
+  "lookFor": "振付師として多くのアーティストの作品を作ってきた感性に注目。8ROCKSを破ったROUND.4「エキチカ」で、作品の世界観をどう体で見せているか見たい。",
+  "trends": [
+   {
+    "title": "aRBが首位争いの8ROCKSを破る",
+    "body": "ROUND.4でKOSÉ 8ROCKSに53.15%で勝利。2連勝で3位に上がり、会場の観客票64.1%はBLOCK VIBEでいちばん高い。"
+   },
+   {
+    "title": "ROUND.5でaRBはLDH SCREAMと対戦",
+    "body": "12月11日の1st Match。SCREAMはROUND.4で今季初勝利を挙げたばかり。"
+   },
+   {
+    "title": "首位DYMは4連勝",
+    "body": "DYM MESSENGERSはROUND.5でSBC NAIL the NAMEと当たる。8ROCKSはBREXA EDGEと対戦。"
+   },
+   {
+    "title": "ROUND.5は12月10日・11日",
+    "body": "10日（木）にBLOCK HYPE、11日（金）にBLOCK VIBE。開演18:30、TOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#avexroyalbrats の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/avexroyalbrats/"
+   },
+   {
+    "label": "#ganmi の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/ganmi/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#avexROYALBRATS",
+   "#kooouya",
+   "#GANMI"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜kooouya プロフィール",
+    "url": "https://home.dleague.co.jp/teams/tah0/dancers/pt9n/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.4 BLOCK VIBE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round4/vibe/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK VIBE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/vibe/"
+   }
+  ],
+  "updatedAt": "2026-12-06T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-05",
   "dayNo": 29,
   "name": "LADY TWIGGZ",
