@@ -1,5 +1,192 @@
 [
  {
+  "date": "2026-12-07",
+  "dayNo": 31,
+  "name": "SHOYA DIVAO",
+  "team": "dip BATTLES",
+  "block": "BLOCK HYPE",
+  "role": "DANCER #32",
+  "instagram": "https://instagram.com/shoyadivao",
+  "profileUrl": "https://home.dleague.co.jp/teams/t2ls/dancers/9q6d/",
+  "headline": "World of Dance日本1位、全米制覇。栃木から世界へ挑むダンスアーティスト。",
+  "why": "自身の振付でWorld of Danceの日本1位（過去最高得点）、翌年は全米のStarbound National Talent Competitionで5部門優勝。今季dip BATTLESに加入した。チームは2勝2敗で、ROUND.5では同じ6ptのCHANGE RAPTURESと当たる。",
+  "videos": [
+   {
+    "id": "50PuaAx___M",
+    "title": "ROUND.4 dip BATTLES「Diggin' Town」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "OlFpxjq4nJM",
+    "title": "ROUND.3 dip BATTLES「J.O.L.T.」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "OjTIdspPYcM",
+    "title": "ROUND.2 dip BATTLES「condense」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.4",
+   "date": "2026-11-26",
+   "work": "Diggin' Town",
+   "us": "dip BATTLES",
+   "usScore": 42.0,
+   "them": "CyberAgent Legit",
+   "themScore": 58.0,
+   "note": "4連勝のLegitに敗れ、連勝は2で止まった。2勝2敗。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "BLOCK HYPE",
+   "round": "ROUND.5",
+   "at": "2026-12-10T18:30:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.5",
+    "date": "2026-12-10",
+    "matches": [
+     {
+      "a": "CyberAgent Legit",
+      "b": "Medical Concierge I’moon",
+      "pick": "CyberAgent Legit",
+      "prob": 85,
+      "reason": "4連勝で並ぶ首位。I'moonはXEEDに0.2ポイント差で惜敗"
+     },
+     {
+      "a": "JTCC OVERRIDES",
+      "b": "List::X",
+      "pick": "List::X",
+      "prob": 85,
+      "reason": "JTCCは4連敗。List::Xは1勝3敗"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "Anker XEED",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 85,
+      "reason": "4連勝の首位。XEEDは3勝1敗で3位"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "dip BATTLES",
+      "pick": "CHANGE RAPTURES",
+      "prob": 75,
+      "reason": "ともに6pt。スコア合計はRAPTURESが27.2ポイント上"
+     },
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Benefit one MONOLIZ",
+      "pick": "Valuence INFINITIES",
+      "prob": 85,
+      "reason": "MONOLIZはまだ勝ちなし。Valuenceは2勝目を挙げた"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.5",
+    "date": "2026-12-11",
+    "matches": [
+     {
+      "a": "avex ROYALBRATS",
+      "b": "LDH SCREAM",
+      "pick": "avex ROYALBRATS",
+      "prob": 72,
+      "reason": "8ROCKSを破り2連勝。会場票64.1%はVIBE最高"
+     },
+     {
+      "a": "DYM MESSENGERS",
+      "b": "SBC NAIL the NAME",
+      "pick": "DYM MESSENGERS",
+      "prob": 85,
+      "reason": "4連勝で単独首位。スコア合計で97.35ポイント上"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "M＆A SOUKEN QUANTS",
+      "prob": 75,
+      "reason": "王者RAISERZを破り2勝目。RUNBULLSは未勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "3勝1敗の2位。スコア合計で51.45ポイント上"
+     },
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "FULLCAST RAISERZ",
+      "pick": "FULLCAST RAISERZ",
+      "prob": 67,
+      "reason": "ともに6pt。スコア合計はRAISERZが18.1ポイント上"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "自身の振付でWorld of Danceの日本1位（過去最高得点）。翌年、全米のStarbound National Talent Competitionで5部門優勝",
+   "PRODUCE 101 JAPANに出演。Da-iCE、MISIA、三浦大知、きゃりーぱみゅぱみゅなど多くのアーティストのツアー・ライブに出演",
+   "地元からでも世界に挑める環境を目指し、自身のスクール「SCLASS Dance Circle」で育成や作品制作も手がける"
+  ],
+  "lookFor": "振付とショーづくりで世界を獲った人が、バトル色の強いdip BATTLESの作品にどう関わるかに注目。ROUND.4「Diggin' Town」と、ROUND.2・3の作品を見比べたい。",
+  "trends": [
+   {
+    "title": "dip BATTLESは2勝2敗",
+    "body": "ROUND.4で4連勝中のCyberAgent Legitに42.0%で敗れた。6ptで7位。"
+   },
+   {
+    "title": "ROUND.5はRAPTURES対dip",
+    "body": "12月10日の4th Match。どちらも6ptで、勝った方が上位に近づく。"
+   },
+   {
+    "title": "首位2チームは同じ日に登場",
+    "body": "KADOKAWA DREAMSはAnker XEED、CyberAgent LegitはMedical Concierge I'moonと対戦。"
+   },
+   {
+    "title": "ROUND.5まであと3日",
+    "body": "10日（木）にBLOCK HYPE、11日（金）にBLOCK VIBE。開演18:30、TOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#dipbattles の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/dipbattles/"
+   },
+   {
+    "label": "#dleague の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/dleague/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#dipBATTLES",
+   "#SHOYADIVAO",
+   "#WorldofDance"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜SHOYA DIVAO プロフィール",
+    "url": "https://home.dleague.co.jp/teams/t2ls/dancers/9q6d/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.4 BLOCK HYPE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round4/hype/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK HYPE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/hype/"
+   }
+  ],
+  "updatedAt": "2026-12-07T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-06",
   "dayNo": 30,
   "name": "kooouya",
