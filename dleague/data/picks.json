@@ -1,5 +1,193 @@
 [
  {
+  "date": "2026-12-09",
+  "dayNo": 33,
+  "name": "HIRO10",
+  "team": "Valuence INFINITIES",
+  "block": "BLOCK HYPE",
+  "role": "DANCER #20",
+  "genre": "BREAKING",
+  "instagram": "https://instagram.com/bboyhiro10",
+  "profileUrl": "https://home.dleague.co.jp/teams/t2ui/dancers/z70r/",
+  "headline": "ワンハンドエルボーエアーの世界王者。ロンドンから、明日のROUND.5へ。",
+  "why": "2023年のFreeStyle Session World Finalsで優勝した、日本人5人目の世界王者。パリ五輪にも出場し、今はロンドンを拠点にValuence INFINITIESで踊る。チームはROUND.4でJTCC OVERRIDESに81.0%で勝ち、明日のROUND.5ではBenefit one MONOLIZと当たる。",
+  "videos": [
+   {
+    "id": "x-QFCO7H7z8",
+    "title": "ROUND.4 Valuence INFINITIES「JAILBREAK」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "6vLmV4vrnCo",
+    "title": "ROUND.3 Valuence INFINITIES「Up and Down」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "UyhoyTxD130",
+    "title": "ROUND.1 Valuence INFINITIES「PROVE」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.4",
+   "date": "2026-11-26",
+   "work": "JAILBREAK",
+   "us": "Valuence INFINITIES",
+   "usScore": 81.0,
+   "them": "JTCC OVERRIDES",
+   "themScore": 19.0,
+   "note": "62ポイント差の快勝で2勝目。6ptで5位。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "BLOCK HYPE",
+   "round": "ROUND.5",
+   "at": "2026-12-10T18:30:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.5",
+    "date": "2026-12-10",
+    "matches": [
+     {
+      "a": "CyberAgent Legit",
+      "b": "Medical Concierge I’moon",
+      "pick": "CyberAgent Legit",
+      "prob": 85,
+      "reason": "4連勝で並ぶ首位。I'moonはXEEDに0.2ポイント差で惜敗"
+     },
+     {
+      "a": "JTCC OVERRIDES",
+      "b": "List::X",
+      "pick": "List::X",
+      "prob": 85,
+      "reason": "JTCCは4連敗。List::Xは1勝3敗"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "Anker XEED",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 85,
+      "reason": "4連勝の首位。XEEDは3勝1敗で3位"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "dip BATTLES",
+      "pick": "CHANGE RAPTURES",
+      "prob": 75,
+      "reason": "ともに6pt。スコア合計はRAPTURESが27.2ポイント上"
+     },
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Benefit one MONOLIZ",
+      "pick": "Valuence INFINITIES",
+      "prob": 85,
+      "reason": "MONOLIZはまだ勝ちなし。Valuenceは2勝目を挙げた"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.5",
+    "date": "2026-12-11",
+    "matches": [
+     {
+      "a": "avex ROYALBRATS",
+      "b": "LDH SCREAM",
+      "pick": "avex ROYALBRATS",
+      "prob": 72,
+      "reason": "8ROCKSを破り2連勝。会場票64.1%はVIBE最高"
+     },
+     {
+      "a": "DYM MESSENGERS",
+      "b": "SBC NAIL the NAME",
+      "pick": "DYM MESSENGERS",
+      "prob": 85,
+      "reason": "4連勝で単独首位。スコア合計で97.35ポイント上"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "M＆A SOUKEN QUANTS",
+      "prob": 75,
+      "reason": "王者RAISERZを破り2勝目。RUNBULLSは未勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "3勝1敗の2位。スコア合計で51.45ポイント上"
+     },
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "FULLCAST RAISERZ",
+      "pick": "FULLCAST RAISERZ",
+      "prob": 67,
+      "reason": "ともに6pt。スコア合計はRAISERZが18.1ポイント上"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "2023年FreeStyle Session World Finalsで優勝。日本人5人目の快挙",
+   "最高難易度の技「ワンハンドエルボーエアー」を武器にパリ五輪に出場。直近1年で国内外10以上の大会で優勝",
+   "ダカール2026ユースオリンピックのアスリート・ロールモデルとして、国際オリンピック委員会から選出"
+  ],
+  "lookFor": "片手で体を浮かせたまま回る大技「ワンハンドエルボーエアー」と、爆発力のあるパワームーブに注目。BREAKINとHIPHOPの精鋭を集めたINFINITIESの作品に、どう勢いを加えるかも見どころ。",
+  "trends": [
+   {
+    "title": "明日はBLOCK HYPEのROUND.5",
+    "body": "12月10日（木）18:30開演。ValuenceはBenefit one MONOLIZと5th Matchで対戦する。"
+   },
+   {
+    "title": "全勝2チームが同じ日に登場",
+    "body": "4連勝のKADOKAWA DREAMSはAnker XEED、CyberAgent LegitはMedical Concierge I'moonと当たる。"
+   },
+   {
+    "title": "Valuenceは「PROVE」を掲げて2勝2敗",
+    "body": "ROUND.4でJTCC OVERRIDESに81.0%で勝利。HIRO10、TSUKKIら世界レベルのBBOYを擁する。"
+   },
+   {
+    "title": "BLOCK VIBEは11日",
+    "body": "首位DYM MESSENGERSはSBC NAIL the NAME、2位KOSÉ 8ROCKSはBREXA EDGEと対戦。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#valuenceinfinities の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/valuenceinfinities/"
+   },
+   {
+    "label": "#bboy の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/bboy/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#ValuenceINFINITIES",
+   "#HIRO10",
+   "#BBOY"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜HIRO10 プロフィール",
+    "url": "https://home.dleague.co.jp/teams/t2ui/dancers/z70r/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.4 BLOCK HYPE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round4/hype/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK HYPE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/hype/"
+   }
+  ],
+  "updatedAt": "2026-12-09T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-08",
   "dayNo": 32,
   "name": "ゆづ",
