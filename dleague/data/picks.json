@@ -1,5 +1,193 @@
 [
  {
+  "date": "2026-12-10",
+  "dayNo": 34,
+  "name": "Hikari Oricci",
+  "team": "Benefit one MONOLIZ",
+  "block": "BLOCK HYPE",
+  "role": "DANCER #33",
+  "genre": "VOGUE",
+  "instagram": "https://instagram.com/hikari.furuta",
+  "profileUrl": "https://home.dleague.co.jp/teams/tbvh/dancers/dcnk/",
+  "headline": "NYのVOGUEファミリーの「Mother」が、今夜こそMONOLIZに初勝利を。",
+  "why": "本場ニューヨークに留学し、VOGUE BALLで勝利を重ねてきたダンサー。2019年にニューヨーク拠点のVOGUEファミリー「House Of Oricci」日本支部のMotherに抜擢された。MONOLIZは開幕4連敗中で、今夜のROUND.5でValuence INFINITIESに挑む。",
+  "videos": [
+   {
+    "id": "_oMAymehhGE",
+    "title": "ROUND.4 Benefit one MONOLIZ「Fujin Raijin」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "u48fo6a5j5g",
+    "title": "ROUND.3 Benefit one MONOLIZ「人」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "TCyPq9aMqIw",
+    "title": "26-27 PV Benefit one MONOLIZ「MONOLIZM」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.4",
+   "date": "2026-11-26",
+   "work": "Fujin Raijin",
+   "us": "Benefit one MONOLIZ",
+   "usScore": 37.7,
+   "them": "KADOKAWA DREAMS",
+   "themScore": 62.3,
+   "note": "首位KADOKAWA DREAMSに敗れ、開幕4連敗。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "BLOCK HYPE",
+   "round": "ROUND.5",
+   "at": "2026-12-10T18:30:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.5",
+    "date": "2026-12-10",
+    "matches": [
+     {
+      "a": "CyberAgent Legit",
+      "b": "Medical Concierge I’moon",
+      "pick": "CyberAgent Legit",
+      "prob": 85,
+      "reason": "4連勝で並ぶ首位。I'moonはXEEDに0.2ポイント差で惜敗"
+     },
+     {
+      "a": "JTCC OVERRIDES",
+      "b": "List::X",
+      "pick": "List::X",
+      "prob": 85,
+      "reason": "JTCCは4連敗。List::Xは1勝3敗"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "Anker XEED",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 85,
+      "reason": "4連勝の首位。XEEDは3勝1敗で3位"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "dip BATTLES",
+      "pick": "CHANGE RAPTURES",
+      "prob": 75,
+      "reason": "ともに6pt。スコア合計はRAPTURESが27.2ポイント上"
+     },
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Benefit one MONOLIZ",
+      "pick": "Valuence INFINITIES",
+      "prob": 85,
+      "reason": "MONOLIZはまだ勝ちなし。Valuenceは2勝目を挙げた"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.5",
+    "date": "2026-12-11",
+    "matches": [
+     {
+      "a": "avex ROYALBRATS",
+      "b": "LDH SCREAM",
+      "pick": "avex ROYALBRATS",
+      "prob": 72,
+      "reason": "8ROCKSを破り2連勝。会場票64.1%はVIBE最高"
+     },
+     {
+      "a": "DYM MESSENGERS",
+      "b": "SBC NAIL the NAME",
+      "pick": "DYM MESSENGERS",
+      "prob": 85,
+      "reason": "4連勝で単独首位。スコア合計で97.35ポイント上"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "M＆A SOUKEN QUANTS",
+      "prob": 75,
+      "reason": "王者RAISERZを破り2勝目。RUNBULLSは未勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "3勝1敗の2位。スコア合計で51.45ポイント上"
+     },
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "FULLCAST RAISERZ",
+      "pick": "FULLCAST RAISERZ",
+      "prob": 67,
+      "reason": "ともに6pt。スコア合計はRAISERZが18.1ポイント上"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "VOGUEに出会い、2015年に本場ニューヨークへ留学。国内外のVOGUE BALL（ダンスバトル）で勝利",
+   "2019年、ニューヨーク拠点のVOGUEファミリー「House Of Oricci」日本支部のMotherに抜擢",
+   "2021年からBenefit one MONOLIZに所属"
+  ],
+  "lookFor": "VOGUEは、ファッション誌のポーズのような決めと、手の動き・床に倒れ込む「ディップ」などで魅せるダンス。VOGUEダンサーがそろうMONOLIZの中心で、どんな見せ方をするかに注目。",
+  "trends": [
+   {
+    "title": "今夜はBLOCK HYPEのROUND.5",
+    "body": "18:30開演、TOYOTA ARENA TOKYO。MONOLIZ対Valuence INFINITIESは5th Match。"
+   },
+   {
+    "title": "MONOLIZは初勝利を狙う",
+    "body": "ここまで4連敗。ROUND.3ではkeijiroが負け試合ながらMVDに選ばれた。"
+   },
+   {
+    "title": "全勝対決の行方",
+    "body": "4連勝のKADOKAWA DREAMSはAnker XEED、CyberAgent LegitはMedical Concierge I'moonと当たる。"
+   },
+   {
+    "title": "BLOCK VIBEは明日11日",
+    "body": "首位DYM MESSENGERSはSBC NAIL the NAME、2位KOSÉ 8ROCKSはBREXA EDGEと対戦。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#monoliz の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/monoliz/"
+   },
+   {
+    "label": "#vogue の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/voguing/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#BenefitoneMONOLIZ",
+   "#HikariOricci",
+   "#VOGUE"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜Hikari Oricci プロフィール",
+    "url": "https://home.dleague.co.jp/teams/tbvh/dancers/dcnk/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.4 BLOCK HYPE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round4/hype/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK HYPE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/hype/"
+   }
+  ],
+  "updatedAt": "2026-12-10T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-09",
   "dayNo": 33,
   "name": "HIRO10",
