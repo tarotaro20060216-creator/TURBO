@@ -1,5 +1,244 @@
 [
  {
+  "date": "2026-12-12",
+  "dayNo": 36,
+  "name": "KTR",
+  "team": "FULLCAST RAISERZ",
+  "block": "BLOCK VIBE",
+  "role": "DANCER #0",
+  "genre": "KRUMP",
+  "instagram": "https://instagram.com/goto_ktr",
+  "profileUrl": "https://home.dleague.co.jp/teams/ttr7/dancers/dzky/",
+  "headline": "日本No.1 KRUMPERと呼ばれる男が、ROUND.5のMVDに。",
+  "why": "昨夜のROUND.5 BLOCK VIBEでMVDに選ばれた。FULLCAST RAISERZはSEGA SAMMY LUXに66.6%で勝ち、9ptで3位に上がった。25-26 SEASONはディレクターとしてチームを初優勝に導いている。",
+  "videos": [
+   {
+    "id": "dlNipzsWOOg",
+    "title": "ROUND.5 BLOCK VIBE 配信アーカイブ（KTRがMVDの回）",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "Dt7E4OvwbZo",
+    "title": "【ソロダンス】FULLCAST RAISERZ / KTR",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "URdIkzTr88w",
+    "title": "ROUND.4 FULLCAST RAISERZ「SOUL SPEAKS」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-11",
+   "us": "FULLCAST RAISERZ",
+   "usScore": 66.6,
+   "them": "SEGA SAMMY LUX",
+   "themScore": 33.4,
+   "note": "3勝目で9pt、BLOCK VIBEの3位。KTRがMVD。ROUND.5のチーム単体の公式動画はまだないため、動画は配信アーカイブ。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.5",
+    "date": "2026-12-11",
+    "matches": [
+     {
+      "a": "avex ROYALBRATS",
+      "b": "LDH SCREAM",
+      "pick": "avex ROYALBRATS",
+      "prob": 72,
+      "reason": "8ROCKSを破り2連勝。会場票64.1%はVIBE最高",
+      "winner": "avex ROYALBRATS"
+     },
+     {
+      "a": "DYM MESSENGERS",
+      "b": "SBC NAIL the NAME",
+      "pick": "DYM MESSENGERS",
+      "prob": 85,
+      "reason": "4連勝で単独首位。スコア合計で97.35ポイント上",
+      "winner": "DYM MESSENGERS"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "M＆A SOUKEN QUANTS",
+      "prob": 75,
+      "reason": "王者RAISERZを破り2勝目。RUNBULLSは未勝利",
+      "winner": "M＆A SOUKEN QUANTS"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "3勝1敗の2位。スコア合計で51.45ポイント上",
+      "winner": "KOSÉ 8ROCKS"
+     },
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "FULLCAST RAISERZ",
+      "pick": "FULLCAST RAISERZ",
+      "prob": 67,
+      "reason": "ともに6pt。スコア合計はRAISERZが18.1ポイント上",
+      "winner": "FULLCAST RAISERZ"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "26-27 SEASON ROUND.5 BLOCK VIBEのMVD",
+   "世界最大級のKRUMP FAMILY「Twiggz Fam」の一員で、新生「RAG POUND」にも所属",
+   "25-26 SEASONはディレクターとしてFULLCAST RAISERZを初優勝へ導いた",
+   "東方神起などアーティストの振付も手がけ、2026年に「うわじまアンバサダー」に就任"
+  ],
+  "lookFor": "KRUMPは、胸を打ちつけるような強い動きで感情をぶつけるダンス。KTRは細かくクリアな動きと正確なコンボが持ち味なので、力強さの中のリズムの細かさに注目。",
+  "trends": [
+   {
+    "title": "BLOCK VIBEの予想は5試合すべて的中",
+    "body": "avex、DYM、QUANTS、8ROCKS、FULLCASTが勝利。HYPEと合わせたROUND.5は10試合中8試合的中。"
+   },
+   {
+    "title": "DYM MESSENGERSが5連勝",
+    "body": "SBC NAIL the NAMEに63.8%で勝って15pt。2位のKOSÉ 8ROCKSは12ptで追う。"
+   },
+   {
+    "title": "QUANTSが接戦を制す",
+    "body": "ONODERA USER RUNBULLSに54.55%で勝利し9pt。RUNBULLSはまだ勝ちがない。"
+   },
+   {
+    "title": "次は1月15日のROUND.6 CYPHER",
+    "body": "年明けはTOYOTA ARENA TOKYOで3日連続開催。ROUND.7はVIBEが1/16、HYPEが1/17。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#krump の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/krump/"
+   },
+   {
+    "label": "#fullcastraiserz の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/fullcastraiserz/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#FULLCASTRAISERZ",
+   "#KTR",
+   "#KRUMP"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜KTR プロフィール",
+    "url": "https://home.dleague.co.jp/teams/ttr7/dancers/dzky/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK VIBE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/vibe/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK VIBE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/vibe/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK HYPE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/hype/"
+   }
+  ],
+  "updatedAt": "2026-12-12T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-11",
   "dayNo": 35,
   "name": "FatSnake",
@@ -100,35 +339,40 @@
       "b": "LDH SCREAM",
       "pick": "avex ROYALBRATS",
       "prob": 72,
-      "reason": "8ROCKSを破り2連勝。会場票64.1%はVIBE最高"
+      "reason": "8ROCKSを破り2連勝。会場票64.1%はVIBE最高",
+      "winner": "avex ROYALBRATS"
      },
      {
       "a": "DYM MESSENGERS",
       "b": "SBC NAIL the NAME",
       "pick": "DYM MESSENGERS",
       "prob": 85,
-      "reason": "4連勝で単独首位。スコア合計で97.35ポイント上"
+      "reason": "4連勝で単独首位。スコア合計で97.35ポイント上",
+      "winner": "DYM MESSENGERS"
      },
      {
       "a": "M＆A SOUKEN QUANTS",
       "b": "ONODERA USER RUNBULLS",
       "pick": "M＆A SOUKEN QUANTS",
       "prob": 75,
-      "reason": "王者RAISERZを破り2勝目。RUNBULLSは未勝利"
+      "reason": "王者RAISERZを破り2勝目。RUNBULLSは未勝利",
+      "winner": "M＆A SOUKEN QUANTS"
      },
      {
       "a": "BREXA EDGE",
       "b": "KOSÉ 8ROCKS",
       "pick": "KOSÉ 8ROCKS",
       "prob": 85,
-      "reason": "3勝1敗の2位。スコア合計で51.45ポイント上"
+      "reason": "3勝1敗の2位。スコア合計で51.45ポイント上",
+      "winner": "KOSÉ 8ROCKS"
      },
      {
       "a": "SEGA SAMMY LUX",
       "b": "FULLCAST RAISERZ",
       "pick": "FULLCAST RAISERZ",
       "prob": 67,
-      "reason": "ともに6pt。スコア合計はRAISERZが18.1ポイント上"
+      "reason": "ともに6pt。スコア合計はRAISERZが18.1ポイント上",
+      "winner": "FULLCAST RAISERZ"
      }
     ]
    }
