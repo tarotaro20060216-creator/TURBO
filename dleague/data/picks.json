@@ -1,5 +1,192 @@
 [
  {
+  "date": "2026-12-13",
+  "dayNo": 37,
+  "name": "柚乃",
+  "team": "BREXA EDGE",
+  "block": "BLOCK VIBE",
+  "role": "DANCER #1",
+  "genre": "HIPHOP",
+  "instagram": "https://instagram.com/yuitake1008",
+  "profileUrl": "https://home.dleague.co.jp/teams/i3df/dancers/9oqs/",
+  "headline": "17歳、World of Dance世界1位。『不可能』を『可能』に変えてきた。",
+  "why": "2009年生まれ、千葉出身の17歳。想像を超える可動域とボディコントロールで、World of Danceで世界1位、Hip Hop International Mini Crew部門で世界2位になった。チームの公式YouTubeの連載「THE 16 RAW STYLES」でも1人目に登場している。",
+  "videos": [
+   {
+    "id": "q38U-lksHuw",
+    "title": "THE 16 RAW STYLES #1 柚乃 from BREXA EDGE",
+    "channel": "BREXA EDGE公式YouTube"
+   },
+   {
+    "id": "7dyNWDKq8Kc",
+    "title": "ROUND.4 BREXA EDGE「common pulse」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "t838kxcxfy8",
+    "title": "26-27 PV BREXA EDGE「like a siren」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-11",
+   "us": "BREXA EDGE",
+   "usScore": 33.3,
+   "them": "KOSÉ 8ROCKS",
+   "themScore": 66.7,
+   "note": "2位8ROCKSに敗れて6pt、BLOCK VIBEの7位。それでもシンクロはBLOCK VIBEで最も高い43.0%。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "World of Danceで世界1位、Hip Hop International Mini Crew部門で世界2位",
+   "中国、タイ、韓国などでゲストパフォーマンスをしてきた",
+   "BREXA EDGEの背番号1。2009年生まれの17歳"
+  ],
+  "lookFor": "持ち味は大きな可動域と、止めと動きの切り替えの速さ。チームの動画で、体のラインがどこまで伸びるかに注目。",
+  "trends": [
+   {
+    "title": "BREXA EDGEはシンクロでBLOCK VIBEトップ",
+    "body": "ROUND.5終了時点で、シンクロの数字は43.0%でBLOCK VIBE1位。順位は6ptで7位。"
+   },
+   {
+    "title": "ROUND.7はLDH SCREAMと対戦",
+    "body": "1月16日のBLOCK VIBE第5試合。ともにROUND.5で敗れたチーム同士。"
+   },
+   {
+    "title": "年明けは3日連続開催",
+    "body": "1/15にROUND.6 CYPHER、1/16にROUND.7 BLOCK VIBE、1/17にBLOCK HYPE。会場はすべてTOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#brexaedge の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/brexaedge/"
+   },
+   {
+    "label": "#dリーグ の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/dリーグ/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#BREXAEDGE",
+   "#柚乃",
+   "#HIPHOP"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜柚乃 プロフィール",
+    "url": "https://home.dleague.co.jp/teams/i3df/dancers/9oqs/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK VIBE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/vibe/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK VIBE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/vibe/"
+   },
+   {
+    "label": "BREXA EDGE｜THE 16 RAW STYLES #1 柚乃",
+    "url": "https://www.youtube.com/watch?v=q38U-lksHuw"
+   }
+  ],
+  "updatedAt": "2026-12-13T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-12",
   "dayNo": 36,
   "name": "KTR",
