@@ -1,5 +1,194 @@
 [
  {
+  "date": "2026-12-14",
+  "dayNo": 38,
+  "name": "CanDoo",
+  "team": "SEGA SAMMY LUX",
+  "block": "BLOCK VIBE",
+  "role": "DANCER #1",
+  "genre": "HIPHOP",
+  "instagram": "https://instagram.com/candoo5827",
+  "profileUrl": "https://home.dleague.co.jp/teams/t1kf/dancers/da2z/",
+  "headline": "“顔で踊る”男。DANCE@LIVE HIPHOPを4度制した日本一。",
+  "why": "「DANCE@LIVE HIPHOP」で2009・2011・2014・2017年と4度優勝した、日本屈指のバトルダンサー。21-22 SEASONはディレクター兼リーダーとしてLUXをシーズン優勝に導いた。ROUND.5の作品「CULTURE NEVER DIES」の公式動画が公開された。",
+  "videos": [
+   {
+    "id": "-M3AyKoGx2c",
+    "title": "ROUND.5 SEGA SAMMY LUX「CULTURE NEVER DIES」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "A5brT3DmSr0",
+    "title": "ROUND.4 SEGA SAMMY LUX「MISSION」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "BhuhmyouUD0",
+    "title": "26-27 PV SEGA SAMMY LUX「勝舞」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-11",
+   "work": "CULTURE NEVER DIES",
+   "us": "SEGA SAMMY LUX",
+   "usScore": 33.4,
+   "them": "FULLCAST RAISERZ",
+   "themScore": 66.6,
+   "note": "3位FULLCASTに敗れて6pt、BLOCK VIBEの6位。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "DANCE@LIVE HIPHOPで4度優勝（2009、2011、2014、2017年）",
+   "20-21 SEASONはリーダーとして総合3位、MOST FAV DANCERにノミネート",
+   "21-22 SEASONはディレクター兼リーダーとしてシーズン優勝",
+   "2026年はMISIAのライブ「星空のライヴ XIII GRAND HORIZON」にダンサーとして出演"
+  ],
+  "lookFor": "“顔で踊る”と言われる表情の強さと、基本の高さからくる迫力が持ち味。動画では動きと一緒に表情も見てほしい。",
+  "trends": [
+   {
+    "title": "ROUND.5の公式動画が続々公開",
+    "body": "SEGA SAMMY LUX「CULTURE NEVER DIES」、CyberAgent Legit「Keep On REAL」、Anker XEED「Electronic」、LDH SCREAM「SUDDEN ATTACK」などが公開された。"
+   },
+   {
+    "title": "LUXの次の相手はRUNBULLS",
+    "body": "1月16日のROUND.7 BLOCK VIBE第1試合。RUNBULLSはここまで5戦全敗。"
+   },
+   {
+    "title": "年明けは3日連続開催",
+    "body": "1/15にROUND.6 CYPHER、1/16にBLOCK VIBE、1/17にBLOCK HYPE。会場はすべてTOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#segasammylux の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/segasammylux/"
+   },
+   {
+    "label": "#hiphopdance の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/hiphopdance/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#SEGASAMMYLUX",
+   "#CanDoo",
+   "#HIPHOP"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜CanDoo プロフィール",
+    "url": "https://home.dleague.co.jp/teams/t1kf/dancers/da2z/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK VIBE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/vibe/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK VIBE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/vibe/"
+   },
+   {
+    "label": "D.LEAGUE公式YouTube｜SEGA SAMMY LUX「CULTURE NEVER DIES」",
+    "url": "https://www.youtube.com/watch?v=-M3AyKoGx2c"
+   }
+  ],
+  "updatedAt": "2026-12-14T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-13",
   "dayNo": 37,
   "name": "柚乃",
