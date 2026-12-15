@@ -1,5 +1,194 @@
 [
  {
+  "date": "2026-12-16",
+  "dayNo": 40,
+  "name": "HAL",
+  "team": "CyberAgent Legit",
+  "block": "BLOCK HYPE",
+  "role": "DANCER #20",
+  "genre": "POPPING",
+  "instagram": "https://instagram.com/hal_.868",
+  "profileUrl": "https://home.dleague.co.jp/teams/t0m9/dancers/kymr/",
+  "headline": "憧れのTAKUMIの動画で始めたPOP。17歳で、その人の隣に立つ。",
+  "why": "2009年生まれ、大分出身の17歳。小学4年生のコロナ禍にYouTubeでTAKUMIの動画を見てPOPと出会い、独学で練習を始めた。いまはそのTAKUMIと同じCyberAgent Legitにいて、チームは5連勝で単独首位。",
+  "videos": [
+   {
+    "id": "2p-Svd7Cd4E",
+    "title": "ROUND.5 CyberAgent Legit「Keep On REAL」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "RvhBQGtj8XM",
+    "title": "ROUND.4 CyberAgent Legit「overcome」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "KuNsfyVfskg",
+    "title": "ROUND.1 CyberAgent Legit「Go Harder」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-10",
+   "work": "Keep On REAL",
+   "us": "CyberAgent Legit",
+   "usScore": 52.2,
+   "them": "Medical Concierge I’moon",
+   "themScore": 47.8,
+   "note": "接戦を制して5連勝、15ptでBLOCK HYPEの単独首位。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "幼稚園の七夕の短冊に「つよいダンサーになる」と書いた",
+   "2024年「DANCE CONTEST DANCE BATTLE with HEAD HUNTER 2024 決勝大会」ペア部門優勝",
+   "2026年「Hook up OSN SPECIAL FUNK」ベスト8",
+   "独学で身につけたレッグワークとフロアムーブを取り入れたスタイル"
+  ],
+  "lookFor": "POPは、筋肉を弾くように動かしてビートを刻むダンス。HALは足さばきや床を使う動きを混ぜるのが持ち味なので、上半身のヒットと下半身の動きの組み合わせに注目。",
+  "trends": [
+   {
+    "title": "Legitは5戦全勝で単独首位",
+    "body": "ROUND.5はMedical Concierge I'moonに52.2%で競り勝ち、15pt。"
+   },
+   {
+    "title": "ROUND.7は首位攻防戦",
+    "body": "1月17日にKADOKAWA DREAMSと対戦。DREAMSは12ptだが、スコア合計は322.05%でBLOCK HYPE1位。"
+   },
+   {
+    "title": "年明けは3日連続開催",
+    "body": "1/15にROUND.6 CYPHER、1/16にBLOCK VIBE、1/17にBLOCK HYPE。会場はすべてTOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#cyberagentlegit の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/cyberagentlegit/"
+   },
+   {
+    "label": "#popping の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/popping/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#CyberAgentLegit",
+   "#HAL",
+   "#POPPING"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜HAL プロフィール",
+    "url": "https://home.dleague.co.jp/teams/t0m9/dancers/kymr/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK HYPE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/hype/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK HYPE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/hype/"
+   },
+   {
+    "label": "D.LEAGUE公式YouTube｜CyberAgent Legit「Keep On REAL」",
+    "url": "https://www.youtube.com/watch?v=2p-Svd7Cd4E"
+   }
+  ],
+  "updatedAt": "2026-12-16T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-15",
   "dayNo": 39,
   "name": "RAIA",
