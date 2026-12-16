@@ -1,5 +1,194 @@
 [
  {
+  "date": "2026-12-17",
+  "dayNo": 41,
+  "name": "YOUTEE",
+  "team": "KOSÉ 8ROCKS",
+  "block": "BLOCK VIBE",
+  "role": "DANCER #77",
+  "genre": "BREAKING",
+  "instagram": "https://instagram.com/youteersc",
+  "profileUrl": "https://home.dleague.co.jp/teams/tmbp/dancers/d5tc/",
+  "headline": "11歳でROCK STEADY CREWへ。世界最年少のB-BOYは、HOUSEでも頂点に。",
+  "why": "5歳でダンスを始め、7歳でアメリカへ。ニューヨークの伝説的チーム「ROCK STEADY CREW」に、11歳で世界最年少の正式メンバーとして認められた。公式プロフィールによると、今年度は国内最高峰のバトル「DANCE ALIVE」のHOUSE部門でも優勝している。",
+  "videos": [
+   {
+    "id": "y0FhmTFuFL8",
+    "title": "ROUND.5 KOSÉ 8ROCKS「UNBREAKABLE」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "o-_vn2gyyD8",
+    "title": "ROUND.4 KOSÉ 8ROCKS「IGNITION」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "pD9iLFwPxfE",
+    "title": "26-27 PV KOSÉ 8ROCKS「Bend」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-11",
+   "work": "UNBREAKABLE",
+   "us": "KOSÉ 8ROCKS",
+   "usScore": 66.7,
+   "them": "BREXA EDGE",
+   "themScore": 33.3,
+   "note": "4勝目で12pt、BLOCK VIBEの2位。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "11歳でROCK STEADY CREWの正式メンバーに。世界最年少",
+   "ブレイキンの「トップロック」の芸術性を高める活動を引っぱる",
+   "DANCE ALIVEのHOUSE部門で優勝（公式プロフィールより）",
+   "テレビCM、雑誌、アーティストのMVにも出演"
+  ],
+  "lookFor": "トップロックは、ブレイキンで床に入る前に立って踊るステップ。YOUTEEはここが持ち味なので、立ちの踊りの音の取り方とスタイルに注目。",
+  "trends": [
+   {
+    "title": "8ROCKSは4勝1敗で2位",
+    "body": "ROUND.5はBREXA EDGEに66.7%で勝利。首位のDYM MESSENGERSとは3pt差。"
+   },
+   {
+    "title": "ROUND.7の相手はSBC NAIL the NAME",
+    "body": "1月16日のBLOCK VIBE第2試合。NAILは6ptで8位。"
+   },
+   {
+    "title": "年明けは3日連続開催",
+    "body": "1/15にROUND.6 CYPHER、1/16にBLOCK VIBE、1/17にBLOCK HYPE。会場はすべてTOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#8rocks の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/8rocks/"
+   },
+   {
+    "label": "#bboy の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/bboy/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#KOSE8ROCKS",
+   "#YOUTEE",
+   "#BREAKING"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜YOUTEE プロフィール",
+    "url": "https://home.dleague.co.jp/teams/tmbp/dancers/d5tc/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK VIBE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/vibe/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK VIBE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/vibe/"
+   },
+   {
+    "label": "D.LEAGUE公式YouTube｜KOSÉ 8ROCKS「UNBREAKABLE」",
+    "url": "https://www.youtube.com/watch?v=y0FhmTFuFL8"
+   }
+  ],
+  "updatedAt": "2026-12-17T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-16",
   "dayNo": 40,
   "name": "HAL",
