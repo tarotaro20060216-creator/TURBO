@@ -1,5 +1,194 @@
 [
  {
+  "date": "2026-12-18",
+  "dayNo": 42,
+  "name": "YUNAPANDA",
+  "team": "CHANGE RAPTURES",
+  "block": "BLOCK HYPE",
+  "role": "DANCER #5",
+  "genre": "R&B",
+  "instagram": "https://instagram.com/yuna_panda1202",
+  "profileUrl": "https://home.dleague.co.jp/teams/tqog/dancers/guix/",
+  "headline": "YOUTHで2年連続1位。R&Bのシルエットで、トップチームに上がってきた。",
+  "why": "2007年生まれ、東京出身の19歳。2024年にCHANGE RAPTURES YOUTHに入り、2年連続でYOUTH総合ランキング1位になった。24-25 SEASONにはSP DANCERとしてD.LEAGUEの舞台にも立っている。",
+  "videos": [
+   {
+    "id": "CZQMPRKk-nA",
+    "title": "ROUND.5 CHANGE RAPTURES「jingle」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "Kdr4GdCqo2g",
+    "title": "ROUND.4 CHANGE RAPTURES「MY ZONE KING」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "JsQYqZrLPhY",
+    "title": "26-27 PV CHANGE RAPTURES「MISSION」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-10",
+   "work": "jingle",
+   "us": "CHANGE RAPTURES",
+   "usScore": 35.8,
+   "them": "dip BATTLES",
+   "themScore": 64.2,
+   "note": "敗れて6pt、BLOCK HYPEの7位。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "CHANGE RAPTURES YOUTHで2年連続の総合ランキング1位",
+   "24-25 SEASONにSP DANCERとしてD.LEAGUEに出場",
+   "Soulm8 DANCE CONTEST FINAL 2023 OPENソロ部門で優勝",
+   "HIPHOP、R&B、POP、JAZZ、SOUL、LOCKなどを幼い頃から習ってきた"
+  ],
+  "lookFor": "R&Bを軸にした、体のラインのきれいさと重みのある表現が持ち味。動画では、止まった瞬間のシルエットに注目。",
+  "trends": [
+   {
+    "title": "RAPTURESは2勝3敗の7位",
+    "body": "ROUND.5はdip BATTLESに35.8%で敗れた。上位とは差があるが、中位は混戦。"
+   },
+   {
+    "title": "ROUND.7の相手はI'moon",
+    "body": "1月17日のBLOCK HYPE第5試合。ともに6ptで、勝った方が中位から抜け出す。"
+   },
+   {
+    "title": "年明けは3日連続開催",
+    "body": "1/15にROUND.6 CYPHER、1/16にBLOCK VIBE、1/17にBLOCK HYPE。会場はすべてTOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#changeraptures の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/changeraptures/"
+   },
+   {
+    "label": "#dリーグ の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/dリーグ/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#CHANGERAPTURES",
+   "#YUNAPANDA",
+   "#RnB"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜YUNAPANDA プロフィール",
+    "url": "https://home.dleague.co.jp/teams/tqog/dancers/guix/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK HYPE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/hype/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK HYPE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/hype/"
+   },
+   {
+    "label": "D.LEAGUE公式YouTube｜CHANGE RAPTURES「jingle」",
+    "url": "https://www.youtube.com/watch?v=CZQMPRKk-nA"
+   }
+  ],
+  "updatedAt": "2026-12-18T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-17",
   "dayNo": 41,
   "name": "YOUTEE",
