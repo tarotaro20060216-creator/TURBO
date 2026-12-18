@@ -1,5 +1,194 @@
 [
  {
+  "date": "2026-12-19",
+  "dayNo": 43,
+  "name": "月乃輪",
+  "team": "Medical Concierge I’moon",
+  "block": "BLOCK HYPE",
+  "role": "DANCER #31",
+  "genre": "HIPHOP",
+  "instagram": "https://instagram.com/wa_tang_slammin",
+  "profileUrl": "https://home.dleague.co.jp/teams/thrd/dancers/zmr7/",
+  "headline": "I'moon史上最年少。初めてのオーディションで、夢をつかんだ。",
+  "why": "2010年生まれ、東京出身の16歳。加入時15歳で、Medical Concierge I'moon史上最年少のHIPHOPダンサーになった。初めて受けたオーディションでDリーガーの座を勝ち取っている。",
+  "videos": [
+   {
+    "id": "lHzUaMNdNIU",
+    "title": "ROUND.5 Medical Concierge I'moon「蕾」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "TALxaxn_XGE",
+    "title": "ROUND.3 Medical Concierge I'moon「SUNRISE」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "f01Eq6zhsro",
+    "title": "26-27 PV Medical Concierge I'moon「Shine Bright Like Moon」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-10",
+   "work": "蕾",
+   "us": "Medical Concierge I’moon",
+   "usScore": 47.8,
+   "them": "CyberAgent Legit",
+   "themScore": 52.2,
+   "note": "全勝の首位Legitに約4ポイント差で惜敗。6ptでBLOCK HYPEの8位。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "15歳で加入した、I'moon史上最年少のHIPHOPダンサー",
+   "3歳から両親が運営する「STREET DANCE COMMUNITY PRORS」でダンスを始めた",
+   "小学2年生でチームを結成し、国内最大級のコンテストや世界大会で上位入賞",
+   "初めて受けたオーディションで26-27 SEASONの加入を決めた"
+  ],
+  "lookFor": "公式プロフィールでは「ダイナミックでありながら、音楽と戯れる遊び心」が持ち味。動画では、音で遊ぶような細かいノリに注目。",
+  "trends": [
+   {
+    "title": "I'moon、首位Legitをあと一歩まで追い詰めた",
+    "body": "ROUND.5は47.8%対52.2%。全勝のLegitにとって今季いちばんの接戦の一つだった。"
+   },
+   {
+    "title": "ROUND.7の相手はCHANGE RAPTURES",
+    "body": "1月17日のBLOCK HYPE第5試合。ともに6ptで、勝った方が中位から抜け出す。"
+   },
+   {
+    "title": "年明けは3日連続開催",
+    "body": "1/15にROUND.6 CYPHER、1/16にBLOCK VIBE、1/17にBLOCK HYPE。会場はすべてTOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#imoon の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/imoon/"
+   },
+   {
+    "label": "#hiphopdance の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/hiphopdance/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#Imoon",
+   "#月乃輪",
+   "#HIPHOP"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜月乃輪 プロフィール",
+    "url": "https://home.dleague.co.jp/teams/thrd/dancers/zmr7/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK HYPE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/hype/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK HYPE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/hype/"
+   },
+   {
+    "label": "D.LEAGUE公式YouTube｜Medical Concierge I'moon「蕾」",
+    "url": "https://www.youtube.com/watch?v=lHzUaMNdNIU"
+   }
+  ],
+  "updatedAt": "2026-12-19T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-18",
   "dayNo": 42,
   "name": "YUNAPANDA",
