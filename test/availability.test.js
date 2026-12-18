@@ -62,4 +62,26 @@ const e2 = parse(t2, { today: new Date(2026, 10, 9) });
 assert.strictEqual(e2[0].start, '2026-11-12T19:30:00+09:00');
 assert.strictEqual(e2[0].end, '2026-11-13T00:00:00+09:00');
 
+
+// 人数が多い順: 2人欠け → 3人欠け → 4人欠け
+const ev6 = { dates: ['2026-12-20'], dayStart: '09:00', dayEnd: '24:00', minMinutes: 120 };
+const six = [
+  { name: 'A', slots: { '2026-12-20': ['18:00-23:00'] } },
+  { name: 'B', slots: { '2026-12-20': ['18:00-23:00'] } },
+  { name: 'C', slots: { '2026-12-20': ['19:00-23:00'] } },
+  { name: 'D', slots: { '2026-12-20': ['20:00-22:00'] } },
+  { name: 'E', slots: { '2026-12-20': ['10:00-12:00'] } },
+  { name: 'F', slots: {} },
+];
+const c6 = A.candidates(ev6, six);
+assert.deepStrictEqual(c6.map(show), [
+  ['2026-12-20', '20:00', '22:00', 'E:欠席,F:欠席'],
+  ['2026-12-20', '19:00', '23:00', 'D:一部参加,E:欠席,F:欠席'],
+  ['2026-12-20', '18:00', '23:00', 'C:遅刻,D:一部参加,E:欠席,F:欠席'],
+]);
+// Eひとりだけの時間（10-12）は、2人以上そろわないので出さない
+assert.ok(!c6.some((x) => A.fmt(x.start) === '10:00'));
+assert.strictEqual(A.toPracticeText([c6[1]]),
+  '【練習日程】\n\n12/20(日) 19-23\n欠席:E、F\n一部参加:D(20:00〜22:00)');
+
 console.log('availability: ok');

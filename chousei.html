@@ -153,7 +153,8 @@
   .c-main { display: grid; gap: 4px; min-width: 0; }
   .c-time { font: 700 17px "Archivo", sans-serif; font-variant-numeric: tabular-nums; letter-spacing: 0; }
   .c-time .len { font-size: 12px; color: var(--sub); font-weight: 600; margin-left: 6px; }
-  .c-who { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12px; color: var(--sub); }
+  .c-who { display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; font-size: 12px; color: var(--sub); }
+  .c-who .note { flex-basis: 100%; line-height: 1.5; }
   .tag { font-size: 11px; font-weight: 800; border-radius: 999px; padding: 2px 9px; letter-spacing: .04em; }
   .tag.all { background: var(--lime); color: var(--on-lime); }
   .tag.one { border: 1.5px solid var(--line); color: var(--ink); padding: 1px 8px; }
@@ -541,6 +542,8 @@
   // ---------- 2. 調整のページ ----------
   let eventId, event = null, answers = [], editingId = null, draft = null;
   const chosen = new Set(); // チェックした候補
+  const MIN_SHOWN = 7; // 候補は人数が多い順に、少なくともこの数まで出す
+  let showAllCands = false;
   const openDates = new Set();
 
   function myId() { return load('chousei:me:' + eventId); }
@@ -591,17 +594,26 @@
     const list = A.candidates(event, answers);
     const all = list.filter((c) => !c.missing.length).length;
     $('candCount').textContent = list.length || '';
-    $('candHint').textContent = hoursLabel(event.minMinutes) + '以上そろう時間' + (answers.length > 1 ? '（1人欠けも含む）' : '');
+    $('candHint').textContent = hoursLabel(event.minMinutes) + '以上空いてる時間を、集まれる人が多い順に';
     if (!list.length) {
       box.append(el('p', 'empty', answers.length > 1
-        ? '全員そろう時間はなさそう。下の「みんなの空き時間」を見てみて。'
+        ? '2人以上そろう時間がなさそう。下の「みんなの空き時間」を見てみて。'
         : '候補になる時間がありません。'));
     } else if (!all && answers.length > 1) {
-      box.append(el('p', 'hint', '全員そろう時間はなし。1人欠けならこのへん。'));
+      box.append(el('p', 'hint', '全員そろう時間はなし。'));
     }
     const keys = new Set(list.map(candKey));
     for (const k of [...chosen]) if (!keys.has(k)) chosen.delete(k);
-    for (const c of list) {
+    // 人数が同じ候補はまとめて出し、合わせて MIN_SHOWN 件以上になったところで区切る
+    let shown = list.length;
+    if (!showAllCands) {
+      shown = 0;
+      while (shown < list.length && shown < MIN_SHOWN) {
+        const n = list[shown].missing.length;
+        while (shown < list.length && list[shown].missing.length === n) shown++;
+      }
+    }
+    for (const c of list.slice(0, shown)) {
       const lab = el('label', 'cand');
       const cb = el('input');
       cb.type = 'checkbox';
@@ -615,18 +627,28 @@
       dt.append(el('span', 'md', p.md), el('span', 'wd', p.wd));
       const main = el('div', 'c-main');
       const time = el('div', 'c-time', A.fmt(c.start) + '–' + A.fmt(c.end));
-      time.append(el('span', 'len', hoursLabel(c.end - c.start)));
+      time.append(el('span', 'len', hoursLabel(c.end - c.start) + ' ・ ' + (answers.length - c.missing.length) + '人'));
       const who = el('div', 'c-who');
       if (!c.missing.length) who.append(el('span', 'tag all', '全員OK'));
       else {
-        const m = c.missing[0];
-        who.append(el('span', 'tag one', m.name + '以外'));
-        who.append(el('span', null, m.kind === '欠席' ? m.name + 'は来れない'
-          : m.name + 'は' + rangesLabel(m.free) + 'なら来れる'));
+        who.append(el('span', 'tag one', c.missing.length + '人欠け'));
+        const absent = c.missing.filter((m) => m.kind === '欠席').map((m) => m.name);
+        const notes = [];
+        if (absent.length) notes.push(absent.join('・') + 'は来れない');
+        for (const m of c.missing) {
+          if (m.kind !== '欠席') notes.push(m.name + 'は' + rangesLabel(m.free) + 'なら来れる');
+        }
+        for (const n of notes) who.append(el('span', 'note', n));
       }
       main.append(time, who);
       lab.append(dt, main, cb);
       box.append(lab);
+    }
+    if (shown < list.length) {
+      const more = el('button', 'ghost small', 'もっと見る（あと' + (list.length - shown) + '件）');
+      more.type = 'button';
+      more.addEventListener('click', () => { showAllCands = true; renderCandidates(); });
+      box.append(more);
     }
     renderOut(list);
   }
