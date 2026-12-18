@@ -96,33 +96,39 @@
     return { kind: '一部参加', free };
   }
 
-  // 候補の時間帯: 全員OK → 1人だけ欠ける、の順
+  // 候補の時間帯: 集まれる人数が多い順（全員OK → 1人欠け → 2人欠け → …）
+  // 「同じメンバーがずっと空いている、それ以上のばせない時間帯」を候補にする。
+  // 2人以上そろう時間だけを出す（回答が1人のときはその人の空き時間）。
   // 戻り値: [{ date, start, end, missing: [{ index, name, kind, free }] }]
   function candidates(event, answers, opts) {
     const total = answers.length;
     if (!total) return [];
     const min = (opts && opts.minMinutes) || event.minMinutes || 60;
+    const floor = Math.min(2, total);
     const [lo, hi] = bounds(event);
     const out = [];
     for (const date of event.dates || []) {
       const segs = segments(answers, date, lo, hi);
-      for (const w of windows(segs, (f) => f.length === total)) {
-        if (w[1] - w[0] >= min) out.push({ date, start: w[0], end: w[1], missing: [] });
-      }
-      if (total < 2) continue;
-      answers.forEach((a, p) => {
-        const mine = clip(rangesOf(a, date), lo, hi);
-        for (const w of windows(segs, (f) => f.length >= total - 1 && (f.length === total || !f.includes(p)))) {
-          if (w[1] - w[0] < min) continue;
-          // 全時間空いているなら「全員OK」と同じなので出さない
-          if (isFree(mine, w[0], w[1])) continue;
-          const part = partOf(clip(mine, w[0], w[1]), w[0], w[1]);
-          out.push({
-            date, start: w[0], end: w[1],
-            missing: [{ index: p, name: a.name, kind: part.kind, free: part.free }],
+      const sets = segs.map((s) => new Set(s.free));
+      for (let i = 0; i < segs.length; i++) {
+        let members = segs[i].free;
+        for (let j = i; j < segs.length; j++) {
+          members = members.filter((k) => sets[j].has(k));
+          if (members.length < floor) break;
+          const start = segs[i].start, end = segs[j].end;
+          if (end - start < min) continue;
+          // 同じメンバーのまま前後にのばせるなら、のばした方を候補にする
+          if (i > 0 && members.every((k) => sets[i - 1].has(k))) continue;
+          if (j + 1 < segs.length && members.every((k) => sets[j + 1].has(k))) continue;
+          const missing = [];
+          answers.forEach((a, p) => {
+            if (members.includes(p)) return;
+            const part = partOf(clip(rangesOf(a, date), start, end), start, end);
+            missing.push({ index: p, name: a.name, kind: part.kind, free: part.free });
           });
+          out.push({ date, start, end, missing });
         }
-      });
+      }
     }
     out.sort((p, q) =>
       p.missing.length - q.missing.length ||
