@@ -1,5 +1,193 @@
 [
  {
+  "date": "2026-12-20",
+  "dayNo": 44,
+  "name": "MATSURI",
+  "team": "avex ROYALBRATS",
+  "block": "BLOCK VIBE",
+  "role": "DANCER #20 / Creative DIRECTOR",
+  "instagram": "https://instagram.com/matsuri_zooom",
+  "profileUrl": "https://home.dleague.co.jp/teams/tah0/dancers/dfio/",
+  "headline": "Legend Tokyo最年少優勝の振付師が、avexの作品をつくる。",
+  "why": "2001年生まれ、東京出身。自分で結成したチーム「ZoooM」で全国大会2連覇、振付の日本一を決めるLegend Tokyoで最年少優勝。avex ROYALBRATSではCreative DIRECTORも務め、チームはROUND.5でLDH SCREAMに59.1%で勝った。",
+  "videos": [
+   {
+    "id": "IhO_Nen8LDM",
+    "title": "ROUND.5 avex ROYALBRATS「OD」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "ji3Ve7uhemw",
+    "title": "ROUND.4 avex ROYALBRATS「エキチカ」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "5SkLyonT62E",
+    "title": "ROUND.3 avex ROYALBRATS「Going up?」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-11",
+   "work": "OD",
+   "us": "avex ROYALBRATS",
+   "usScore": 59.1,
+   "them": "LDH SCREAM",
+   "themScore": 40.9,
+   "note": "3勝目で9pt、BLOCK VIBEの4位。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "振付の日本一を決める「Legend Tokyo」で最年少優勝",
+   "2026年「Vibe Dance Competition」Jr部門に振付師として出場し、世界一",
+   "指導する目黒日大高校ダンス部で2度の日本一。二宮和也のライブ振付も担当",
+   "バレエからストリートまで学び、アクロバットも得意"
+  ],
+  "lookFor": "振付師としての顔を持つので、1人の動きより「全体の見せ方」に注目。隊形の変化や、音に合わせた絵の切り替えがポイント。",
+  "trends": [
+   {
+    "title": "avexは3勝2敗で4位",
+    "body": "ROUND.5はLDH SCREAMに59.1%で勝利。3位FULLCASTとは同じ9ptで、スコア合計の差で4位。"
+   },
+   {
+    "title": "ROUND.7の相手はM＆A SOUKEN QUANTS",
+    "body": "1月16日のBLOCK VIBE第4試合。QUANTSも9ptで、上位に残るための直接対決。"
+   },
+   {
+    "title": "年明けは3日連続開催",
+    "body": "1/15にROUND.6 CYPHER、1/16にBLOCK VIBE、1/17にBLOCK HYPE。会場はすべてTOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#avexroyalbrats の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/avexroyalbrats/"
+   },
+   {
+    "label": "#choreography の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/choreography/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#avexROYALBRATS",
+   "#MATSURI",
+   "#ZoooM"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜MATSURI プロフィール",
+    "url": "https://home.dleague.co.jp/teams/tah0/dancers/dfio/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK VIBE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/vibe/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK VIBE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/vibe/"
+   },
+   {
+    "label": "D.LEAGUE公式YouTube｜avex ROYALBRATS「OD」",
+    "url": "https://www.youtube.com/watch?v=IhO_Nen8LDM"
+   }
+  ],
+  "updatedAt": "2026-12-20T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-19",
   "dayNo": 43,
   "name": "月乃輪",
