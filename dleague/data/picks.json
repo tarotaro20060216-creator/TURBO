@@ -1,5 +1,194 @@
 [
  {
+  "date": "2026-12-22",
+  "dayNo": 46,
+  "name": "MIZUHO",
+  "team": "SBC NAIL the NAME",
+  "block": "BLOCK VIBE",
+  "role": "DANCER #24 / 副リーダー",
+  "genre": "HIPHOP",
+  "instagram": "https://instagram.com/mizuho_0530",
+  "profileUrl": "https://home.dleague.co.jp/teams/r79h/dancers/mz6e/",
+  "headline": "DREAMSの1.5軍で3年。たどり着いた舞台で、副リーダーを担う。",
+  "why": "2005年生まれ、福岡出身。KADOKAWA DREAMSの1.5軍として約3年、D.LEAGUEの舞台を目指してリハーサルや作品づくりに関わってきた。2026年に新チームSBC NAIL the NAMEに加入し、副リーダーを務めている。",
+  "videos": [
+   {
+    "id": "Fl1ixZXgazg",
+    "title": "ROUND.5 SBC NAIL the NAME「Illisis」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "LkEQJpVhIZA",
+    "title": "ROUND.4 SBC NAIL the NAME「No Labels」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "aQWYtqJ5qXk",
+    "title": "26-27 PV SBC NAIL the NAME「GIRLS!」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-11",
+   "work": "Illisis",
+   "us": "SBC NAIL the NAME",
+   "usScore": 36.2,
+   "them": "DYM MESSENGERS",
+   "themScore": 63.8,
+   "note": "全勝の首位DYMに敗れて6pt、BLOCK VIBEの8位。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "KADOKAWA DREAMSの1.5軍として約3年活動",
+   "SBC NAIL the NAMEの副リーダー",
+   "2024年『HiGH&LOW THE 戦国』に出演",
+   "2025年『POP YOURS 2025』でAwichのバックダンサー"
+  ],
+  "lookFor": "公式プロフィールでは「こだわり抜いたシルエットと力強いグルーヴ」で、ひと目で分かる踊りが魅力。動画では形の決め方に注目。",
+  "trends": [
+   {
+    "title": "NAILは2勝3敗の8位",
+    "body": "ROUND.5は首位DYM MESSENGERSに36.2%で敗れた。新チームとして中位をうかがう。"
+   },
+   {
+    "title": "ROUND.7の相手はKOSÉ 8ROCKS",
+    "body": "1月16日のBLOCK VIBE第2試合。8ROCKSは4勝1敗の2位。"
+   },
+   {
+    "title": "年明けは3日連続開催",
+    "body": "1/15にROUND.6 CYPHER、1/16にBLOCK VIBE、1/17にBLOCK HYPE。会場はすべてTOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#nailthename の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/nailthename/"
+   },
+   {
+    "label": "#hiphopdance の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/hiphopdance/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#SBCNAILtheNAME",
+   "#MIZUHO",
+   "#HIPHOP"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜MIZUHO プロフィール",
+    "url": "https://home.dleague.co.jp/teams/r79h/dancers/mz6e/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK VIBE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/vibe/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK VIBE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/vibe/"
+   },
+   {
+    "label": "D.LEAGUE公式YouTube｜SBC NAIL the NAME「Illisis」",
+    "url": "https://www.youtube.com/watch?v=Fl1ixZXgazg"
+   }
+  ],
+  "updatedAt": "2026-12-22T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-21",
   "dayNo": 45,
   "name": "Jillie Jay",
