@@ -1,5 +1,193 @@
 [
  {
+  "date": "2026-12-23",
+  "dayNo": 47,
+  "name": "TSUKKI",
+  "team": "Valuence INFINITIES",
+  "block": "BLOCK HYPE",
+  "role": "DANCER #19",
+  "genre": "BREAKING",
+  "instagram": "https://instagram.com/bboy_tsukki",
+  "profileUrl": "https://home.dleague.co.jp/teams/t2ui/dancers/d4nf/",
+  "headline": "CYPHER SOLOで2年連続1位。次のROUND.6の主役候補。",
+  "why": "2006年生まれ、大阪出身のB-BOY。D.LEAGUEのCYPHER ROUNDのSOLOで2年連続1位、MVDは通算3回。次のROUND.6（1/15）はそのCYPHER ROUNDなので、3年連続がかかる。",
+  "videos": [
+   {
+    "id": "x-QFCO7H7z8",
+    "title": "ROUND.4 Valuence INFINITIES「JAILBREAK」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "6vLmV4vrnCo",
+    "title": "ROUND.3 Valuence INFINITIES「Up and Down」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "HeTwaCiFwDA",
+    "title": "26-27 PV Valuence INFINITIES「頂-ITADAKI-」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-10",
+   "us": "Valuence INFINITIES",
+   "usScore": 61.5,
+   "them": "Benefit one MONOLIZ",
+   "themScore": 38.5,
+   "note": "3勝目で9pt、BLOCK HYPEの4位。動画はチームの過去ROUNDのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "D.LEAGUEのCYPHER ROUND・SOLOで2年連続1位、MVDは通算3回",
+   "Free Style Session World Finals 2024（アメリカ）優勝",
+   "FISE Montpellier 2026（フランス）優勝",
+   "キッズ時代にマイナビ DANCE ALIVE Kids部門2連覇、全日本ユース部門優勝"
+  ],
+  "lookFor": "得意はパワームーブ（体を大きく回し続ける大技）。動画では、回転の速さと、そこから音にぴたりと止める流れに注目。",
+  "trends": [
+   {
+    "title": "1月15日はROUND.6 CYPHER",
+    "body": "TOYOTA ARENA TOKYOで18:00開演。チーム対抗とは違う、即興中心のラウンド。"
+   },
+   {
+    "title": "Valuenceは3勝2敗の4位",
+    "body": "ROUND.5はBenefit one MONOLIZに61.5%で勝利し9pt。"
+   },
+   {
+    "title": "ROUND.7の相手はAnker XEED",
+    "body": "1月17日のBLOCK HYPE第1試合。XEEDはROUND.5で首位争いのKADOKAWA DREAMSに勝った。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#valuenceinfinities の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/valuenceinfinities/"
+   },
+   {
+    "label": "#bboy の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/bboy/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#ValuenceINFINITIES",
+   "#TSUKKI",
+   "#BREAKING"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜TSUKKI プロフィール",
+    "url": "https://home.dleague.co.jp/teams/t2ui/dancers/d4nf/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK HYPE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/hype/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.6 CYPHER",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round6/cypher/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK HYPE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/hype/"
+   }
+  ],
+  "updatedAt": "2026-12-23T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-22",
   "dayNo": 46,
   "name": "MIZUHO",
