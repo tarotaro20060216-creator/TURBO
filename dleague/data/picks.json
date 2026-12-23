@@ -1,5 +1,194 @@
 [
  {
+  "date": "2026-12-24",
+  "dayNo": 48,
+  "name": "Cheri",
+  "team": "Benefit one MONOLIZ",
+  "block": "BLOCK HYPE",
+  "role": "DANCER #5",
+  "genre": "WAACKING / JAZZ",
+  "instagram": "https://instagram.com/_chericheri_",
+  "profileUrl": "https://home.dleague.co.jp/teams/tbvh/dancers/d9um/",
+  "headline": "長い手足のWAACK。初勝利を待つMONOLIZで、才能が爆発する瞬間を待つ。",
+  "why": "2001年生まれ、長崎出身。WAACKとJAZZが主なジャンルで、中高生の頃から海外のコンテストで優勝してきた。22-23 SEASONからBenefit one MONOLIZにいて、チームは次のROUND.7で同じく未勝利のJTCC OVERRIDESと今季初勝利をかけて戦う。",
+  "videos": [
+   {
+    "id": "ZjrjJyS4a90",
+    "title": "ROUND.5 Benefit one MONOLIZ「ILLMATIC \"M\"」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "_oMAymehhGE",
+    "title": "ROUND.4 Benefit one MONOLIZ「Fujin Raijin」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "TCyPq9aMqIw",
+    "title": "26-27 PV Benefit one MONOLIZ「MONOLIZM」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-10",
+   "work": "ILLMATIC \"M\"",
+   "us": "Benefit one MONOLIZ",
+   "usScore": 38.5,
+   "them": "Valuence INFINITIES",
+   "themScore": 61.5,
+   "note": "5戦全敗で0pt。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "WAACKとJAZZが主なジャンル。長い手足を使った踊りが持ち味",
+   "中高生の頃から海外のコンテストで優勝、海外のテレビ番組にも出演",
+   "最近は即興の楽しさに気づき、バトルにも挑戦中",
+   "22-23 SEASONからBenefit one MONOLIZに所属"
+  ],
+  "lookFor": "WAACKINGは、腕を速く大きく振り回してポーズを決めるダンス。Cheriは手足が長いので、腕の軌道の大きさと決めのポーズに注目。",
+  "trends": [
+   {
+    "title": "MONOLIZは5戦全敗",
+    "body": "ROUND.5はValuence INFINITIESに38.5%で敗れた。まだ勝ち点がない。"
+   },
+   {
+    "title": "ROUND.7は未勝利どうしの対戦",
+    "body": "1月17日のBLOCK HYPE第3試合でJTCC OVERRIDESと対戦。どちらかが今季初勝利をつかむ。"
+   },
+   {
+    "title": "年明けは3日連続開催",
+    "body": "1/15にROUND.6 CYPHER、1/16にBLOCK VIBE、1/17にBLOCK HYPE。会場はすべてTOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#monoliz の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/monoliz/"
+   },
+   {
+    "label": "#waacking の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/waacking/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#MONOLIZ",
+   "#Cheri",
+   "#WAACKING"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜Cheri プロフィール",
+    "url": "https://home.dleague.co.jp/teams/tbvh/dancers/d9um/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK HYPE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/hype/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK HYPE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/hype/"
+   },
+   {
+    "label": "D.LEAGUE公式YouTube｜Benefit one MONOLIZ「ILLMATIC \"M\"」",
+    "url": "https://www.youtube.com/watch?v=ZjrjJyS4a90"
+   }
+  ],
+  "updatedAt": "2026-12-24T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-23",
   "dayNo": 47,
   "name": "TSUKKI",
