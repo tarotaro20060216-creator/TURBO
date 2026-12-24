@@ -1,5 +1,194 @@
 [
  {
+  "date": "2026-12-25",
+  "dayNo": 49,
+  "name": "Tamaki",
+  "team": "M＆A SOUKEN QUANTS",
+  "block": "BLOCK VIBE",
+  "role": "DANCER #33",
+  "genre": "ANIMATION",
+  "instagram": "https://instagram.com/tmk3n",
+  "profileUrl": "https://home.dleague.co.jp/teams/tv2x/dancers/fobc/",
+  "headline": "踊る珈琲屋。ダンスとコーヒー、二つの表現を持つアニメーションダンサー。",
+  "why": "アニメーションスタイルを軸に、力強さと繊細さを合わせ持つダンサー。2021年からは自分のコーヒーブランド「LILCRIBCOFFEE」を運営し、DJもこなす。QUANTSはROUND.5でRUNBULLSに競り勝ち、9ptまで伸ばした。",
+  "videos": [
+   {
+    "id": "FoaF5uNbxzo",
+    "title": "ROUND.5 M&A SOUKEN QUANTS「BUG:Hz」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "cfRWROnShuE",
+    "title": "ROUND.4 M&A SOUKEN QUANTS「Water Crown」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "FtTbPAX38dI",
+    "title": "26-27 PV M&A SOUKEN QUANTS「THE NAVY PRIDE」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-11",
+   "work": "BUG:Hz",
+   "us": "M＆A SOUKEN QUANTS",
+   "usScore": 54.55,
+   "them": "ONODERA USER RUNBULLS",
+   "themScore": 45.45,
+   "note": "3勝目で9pt、BLOCK VIBEの5位。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "アニメーションスタイルが軸。力強さと繊細さを合わせ持つ",
+   "2021年からコーヒーブランド「LILCRIBCOFFEE」を運営",
+   "DJとしても活動",
+   "海外でのゲスト出演やダンスイベントのジャッジも務める"
+  ],
+  "lookFor": "アニメーションは、ロボットやコマ送りのように動きを区切って見せるダンス。動きを止める瞬間と、なめらかにつなぐ瞬間の切り替えに注目。",
+  "trends": [
+   {
+    "title": "QUANTSは3勝2敗の5位",
+    "body": "ROUND.5はONODERA USER RUNBULLSに54.55%で勝利。3〜5位が9ptで並ぶ混戦。"
+   },
+   {
+    "title": "ROUND.7の相手はavex ROYALBRATS",
+    "body": "1月16日のBLOCK VIBE第4試合。同じ9ptどうしの直接対決。"
+   },
+   {
+    "title": "年明けは3日連続開催",
+    "body": "1/15にROUND.6 CYPHER、1/16にBLOCK VIBE、1/17にBLOCK HYPE。会場はすべてTOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#quants の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/quants/"
+   },
+   {
+    "label": "#animationdance の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/animationdance/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#QUANTS",
+   "#Tamaki",
+   "#ANIMATION"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜Tamaki プロフィール",
+    "url": "https://home.dleague.co.jp/teams/tv2x/dancers/fobc/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK VIBE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/vibe/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK VIBE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/vibe/"
+   },
+   {
+    "label": "D.LEAGUE公式YouTube｜M&A SOUKEN QUANTS「BUG:Hz」",
+    "url": "https://www.youtube.com/watch?v=FoaF5uNbxzo"
+   }
+  ],
+  "updatedAt": "2026-12-25T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-24",
   "dayNo": 48,
   "name": "Cheri",
