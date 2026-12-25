@@ -1,5 +1,194 @@
 [
  {
+  "date": "2026-12-26",
+  "dayNo": 50,
+  "name": "eigh10",
+  "team": "JTCC OVERRIDES",
+  "block": "BLOCK HYPE",
+  "role": "DANCER #1",
+  "genre": "HIPHOP / FREESTYLE",
+  "instagram": "https://instagram.com/eigh10_fukasawa",
+  "profileUrl": "https://home.dleague.co.jp/teams/gfi2/dancers/1qbn/",
+  "headline": "“ダンスのオリンピック”を2度制した180cm。新チームの背番号1。",
+  "why": "2004年生まれ、神奈川出身。「ダンスのオリンピック」と呼ばれるWORLD HIPHOP DANCE CHAMPIONSHIPで2019年と2021年に優勝した。22-23 SEASONからCHANGE RAPTURES（当時SEPTENI RAPTURES）で4年間戦い、今季は新チームJTCC OVERRIDESの背番号1。",
+  "videos": [
+   {
+    "id": "gkx-Ay9L5Q8",
+    "title": "ROUND.5 JTCC OVERRIDES「Resonate.」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "1Nwwa-dvrKA",
+    "title": "ROUND.4 JTCC OVERRIDES「WIDE more WIDE」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "exsoMn2oiNo",
+    "title": "26-27 PV JTCC OVERRIDES「OVERRIDES」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-10",
+   "work": "Resonate.",
+   "us": "JTCC OVERRIDES",
+   "usScore": 19.3,
+   "them": "List::X",
+   "themScore": 80.7,
+   "note": "5戦全敗で0pt。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "WORLD HIPHOP DANCE CHAMPIONSHIPで2019年・2021年に優勝",
+   "22-23 SEASONからCHANGE RAPTURESで4年間プレー。24-25 SEASONのCHAMPIONSHIPで3位",
+   "指導する生徒が韓国の大会「ALL GENERATION CHAMPIONSHIP」で優勝",
+   "180cmの身長を生かしたダイナミックなフリースタイル"
+  ],
+  "lookFor": "HIPHOPを土台に、いろいろなジャンルを混ぜた自分だけのスタイルが持ち味。180cmの体を大きく使う動きに注目。",
+  "trends": [
+   {
+    "title": "JTCC OVERRIDESは5戦全敗",
+    "body": "ROUND.5はList::Xに19.3%で敗れた。新チームとして初勝利を待つ。"
+   },
+   {
+    "title": "ROUND.7は未勝利どうしの対戦",
+    "body": "1月17日のBLOCK HYPE第3試合でBenefit one MONOLIZと対戦。どちらかが今季初勝利。"
+   },
+   {
+    "title": "年明けは3日連続開催",
+    "body": "1/15にROUND.6 CYPHER、1/16にBLOCK VIBE、1/17にBLOCK HYPE。会場はすべてTOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#jtccoverrides の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/jtccoverrides/"
+   },
+   {
+    "label": "#hiphopdance の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/hiphopdance/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#JTCCOVERRIDES",
+   "#eigh10",
+   "#HIPHOP"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜eigh10 プロフィール",
+    "url": "https://home.dleague.co.jp/teams/gfi2/dancers/1qbn/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK HYPE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/hype/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK HYPE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/hype/"
+   },
+   {
+    "label": "D.LEAGUE公式YouTube｜JTCC OVERRIDES「Resonate.」",
+    "url": "https://www.youtube.com/watch?v=gkx-Ay9L5Q8"
+   }
+  ],
+  "updatedAt": "2026-12-26T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-25",
   "dayNo": 49,
   "name": "Tamaki",
