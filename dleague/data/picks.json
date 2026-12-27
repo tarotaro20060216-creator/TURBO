@@ -1,5 +1,193 @@
 [
  {
+  "date": "2026-12-28",
+  "dayNo": 52,
+  "name": "Yasmin",
+  "team": "DYM MESSENGERS",
+  "block": "BLOCK VIBE",
+  "role": "DANCER #56",
+  "genre": "BREAKING",
+  "instagram": "https://instagram.com/malika__yasmin",
+  "profileUrl": "https://home.dleague.co.jp/teams/t5fa/dancers/d3t7/",
+  "headline": "世界に名を轟かせるJapan B-girl。全勝DYMの一員。",
+  "why": "兵庫出身のB-girl。キッズ時代からシーンの中心にいて、Freestyle Session World FinalsのB-girlソロ、Battle Of The YearのB-girl部門、OLD SCHOOL NIGHTなどで優勝を重ねてきた。DYM MESSENGERSは5戦全勝でBLOCK VIBEの首位。",
+  "videos": [
+   {
+    "id": "3ts46--9AZw",
+    "title": "DYM MESSENGERS「Shaman」（最新）",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "AefjLGsmdUs",
+    "title": "ROUND.4 DYM MESSENGERS「RUNAWAY CITY」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "JUgvAFWBH4I",
+    "title": "26-27 PV DYM MESSENGERS「In my eyes」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-11",
+   "us": "DYM MESSENGERS",
+   "usScore": 63.8,
+   "them": "SBC NAIL the NAME",
+   "themScore": 36.2,
+   "note": "5連勝で15pt、BLOCK VIBEの首位。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "Freestyle Session World FinalsのB-girlソロで優勝",
+   "Battle Of The YearのB-girl部門、OLD SCHOOL NIGHTでも優勝",
+   "2023年にRed Bull BC One World FinalのB-girl部門に出場",
+   "モデルとしても活動"
+  ],
+  "lookFor": "B-girlはブレイキンを踊る女性ダンサーのこと。DYMは全員がそろうと迫力が出るチームなので、Yasminの床の動きがチームの中でどう生きるかに注目。",
+  "trends": [
+   {
+    "title": "DYMは5戦全勝で首位",
+    "body": "ROUND.5はSBC NAIL the NAMEに63.8%で勝って15pt。2位の8ROCKSとは3pt差。"
+   },
+   {
+    "title": "ROUND.7は3位FULLCASTとの上位対決",
+    "body": "1月16日のBLOCK VIBE第3試合。FULLCASTは昨季王者で、ROUND.5ではKTRがMVD。"
+   },
+   {
+    "title": "年明けは3日連続開催",
+    "body": "1/15にROUND.6 CYPHER、1/16にBLOCK VIBE、1/17にBLOCK HYPE。会場はすべてTOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#dymmessengers の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/dymmessengers/"
+   },
+   {
+    "label": "#bgirl の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/bgirl/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#DYMMESSENGERS",
+   "#Yasmin",
+   "#BGIRL"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜Yasmin プロフィール",
+    "url": "https://home.dleague.co.jp/teams/t5fa/dancers/d3t7/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK VIBE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/vibe/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK VIBE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/vibe/"
+   },
+   {
+    "label": "D.LEAGUE公式YouTube｜DYM MESSENGERS「Shaman」",
+    "url": "https://www.youtube.com/watch?v=3ts46--9AZw"
+   }
+  ],
+  "updatedAt": "2026-12-28T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-27",
   "dayNo": 51,
   "name": "KISA",
