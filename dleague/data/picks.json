@@ -1,5 +1,191 @@
 [
  {
+  "date": "2026-12-30",
+  "dayNo": 54,
+  "name": "武蔵",
+  "team": "LDH SCREAM",
+  "block": "BLOCK VIBE",
+  "role": "DANCER #0",
+  "profileUrl": "https://home.dleague.co.jp/teams/sng6/dancers/0mat/",
+  "headline": "優勝歴80。仮面ライダーに憧れた少年は、LDH SCREAMの“絶対的存在”に。",
+  "why": "2009年生まれ、東京出身の高校生。仮面ライダーに憧れて4歳でダンスを始め、6歳でバトルデビュー。優勝歴は80にのぼり、バトルとコンテストの両方で日本一を経験している。公式プロフィールでは「実力でチームを牽引するLDH SCREAMの絶対的存在」。",
+  "videos": [
+   {
+    "id": "2uLP7P9j9d0",
+    "title": "ROUND.5 LDH SCREAM「SUDDEN ATTACK」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "reMQyzXuD9s",
+    "title": "ROUND.3 LDH SCREAM「STEP BACK」",
+    "channel": "D.LEAGUE公式YouTube"
+   },
+   {
+    "id": "wBKGVE-t0uo",
+    "title": "26-27 PV LDH SCREAM「'L'ocked in」",
+    "channel": "D.LEAGUE公式YouTube"
+   }
+  ],
+  "match": {
+   "round": "ROUND.5",
+   "date": "2026-12-11",
+   "work": "SUDDEN ATTACK",
+   "us": "LDH SCREAM",
+   "usScore": 40.9,
+   "them": "avex ROYALBRATS",
+   "themScore": 59.1,
+   "note": "1勝4敗の3ptで、BLOCK VIBEの9位。動画はチームのパフォーマンス。"
+  },
+  "nextRound": {
+   "block": "CYPHER",
+   "round": "ROUND.6",
+   "at": "2027-01-15T18:00:00+09:00"
+  },
+  "predictions": [
+   {
+    "block": "BLOCK VIBE",
+    "round": "ROUND.7",
+    "date": "2027-01-16",
+    "matches": [
+     {
+      "a": "SEGA SAMMY LUX",
+      "b": "ONODERA USER RUNBULLS",
+      "pick": "SEGA SAMMY LUX",
+      "prob": 85,
+      "reason": "RUNBULLSはここまで5戦全敗で0pt"
+     },
+     {
+      "a": "SBC NAIL the NAME",
+      "b": "KOSÉ 8ROCKS",
+      "pick": "KOSÉ 8ROCKS",
+      "prob": 85,
+      "reason": "8ROCKSはROUND.5でBREXAに66.7%で勝利"
+     },
+     {
+      "a": "FULLCAST RAISERZ",
+      "b": "DYM MESSENGERS",
+      "pick": "DYM MESSENGERS",
+      "prob": 76,
+      "reason": "全勝のDYMと3位FULLCASTの上位対決"
+     },
+     {
+      "a": "M＆A SOUKEN QUANTS",
+      "b": "avex ROYALBRATS",
+      "pick": "avex ROYALBRATS",
+      "prob": 85,
+      "reason": "avexはROUND.5でLDHに59.1%で勝利"
+     },
+     {
+      "a": "BREXA EDGE",
+      "b": "LDH SCREAM",
+      "pick": "LDH SCREAM",
+      "prob": 63,
+      "reason": "ともにROUND.5で敗れ、巻き返しを狙う"
+     }
+    ]
+   },
+   {
+    "block": "BLOCK HYPE",
+    "round": "ROUND.7",
+    "date": "2027-01-17",
+    "matches": [
+     {
+      "a": "Valuence INFINITIES",
+      "b": "Anker XEED",
+      "pick": "Valuence INFINITIES",
+      "prob": 59,
+      "reason": "XEEDはROUND.5で首位DREAMSに勝利"
+     },
+     {
+      "a": "List::X",
+      "b": "dip BATTLES",
+      "pick": "List::X",
+      "prob": 71,
+      "reason": "List::XはROUND.5でMVDのFatSnakeが活躍"
+     },
+     {
+      "a": "Benefit one MONOLIZ",
+      "b": "JTCC OVERRIDES",
+      "pick": "Benefit one MONOLIZ",
+      "prob": 85,
+      "reason": "ともに未勝利、今季初勝利をかけた一戦"
+     },
+     {
+      "a": "KADOKAWA DREAMS",
+      "b": "CyberAgent Legit",
+      "pick": "KADOKAWA DREAMS",
+      "prob": 56,
+      "reason": "全勝Legitとスコア1位DREAMSの首位攻防"
+     },
+     {
+      "a": "CHANGE RAPTURES",
+      "b": "Medical Concierge I’moon",
+      "pick": "CHANGE RAPTURES",
+      "prob": 56,
+      "reason": "ともに6pt、中位から抜け出す一戦"
+     }
+    ]
+   }
+  ],
+  "predictionNote": "ROUNDごとの得票率の合計（公式の順位表のスコア）の差から勝率を出しています。あくまで予想です。",
+  "highlights": [
+   "優勝歴80。ダンスバトルとコンテストの両方で日本一を経験",
+   "マイナビDANCE ALIVE HERO'Sのキッズ部門で4年連続ファイナリスト",
+   "TVCMにメインキャストとして出演",
+   "LDH SCREAMの背番号0"
+  ],
+  "lookFor": "バトルで勝ち続けてきたダンサーなので、チームの作品の中でも一人で目を引く瞬間があるはず。動画では背番号0の動きを追ってみて。",
+  "trends": [
+   {
+    "title": "LDH SCREAMは1勝4敗の9位",
+    "body": "ROUND.5はavex ROYALBRATSに40.9%で敗れた。シンクロの数字はBLOCK VIBEで2番目に高い40.3%。"
+   },
+   {
+    "title": "ROUND.7の相手はBREXA EDGE",
+    "body": "1月16日のBLOCK VIBE第5試合。BREXAはシンクロがBLOCK VIBEトップの43.0%。"
+   },
+   {
+    "title": "年明けは3日連続開催",
+    "body": "1/15にROUND.6 CYPHER、1/16にBLOCK VIBE、1/17にBLOCK HYPE。会場はすべてTOYOTA ARENA TOKYO。"
+   }
+  ],
+  "links": [
+   {
+    "label": "#ldhscream の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/ldhscream/"
+   },
+   {
+    "label": "#dリーグ の投稿を見る",
+    "url": "https://www.instagram.com/explore/tags/dリーグ/"
+   }
+  ],
+  "tags": [
+   "#Dリーグ",
+   "#DLEAGUE",
+   "#LDHSCREAM",
+   "#武蔵"
+  ],
+  "sources": [
+   {
+    "label": "D.LEAGUE公式｜武蔵 プロフィール",
+    "url": "https://home.dleague.co.jp/teams/sng6/dancers/0mat/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.5 BLOCK VIBE 結果",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round5/vibe/result/"
+   },
+   {
+    "label": "D.LEAGUE公式｜ROUND.7 BLOCK VIBE 対戦表",
+    "url": "https://home.dleague.co.jp/games/season/26-27/round7/vibe/"
+   },
+   {
+    "label": "D.LEAGUE公式YouTube｜LDH SCREAM「SUDDEN ATTACK」",
+    "url": "https://www.youtube.com/watch?v=2uLP7P9j9d0"
+   }
+  ],
+  "updatedAt": "2026-12-30T05:30:00+09:00"
+ },
+ {
   "date": "2026-12-29",
   "dayNo": 53,
   "name": "大野 愛地",
